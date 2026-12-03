@@ -17,10 +17,10 @@ window.ALBUMS = [
         "ratio": 1.7778,
         "caption": "",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "video": "https://player.vimeo.com/video/1252381251?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=6c8f0bee93",
@@ -30,10 +30,10 @@ window.ALBUMS = [
         "ratio": 1.7778,
         "caption": "",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "video": "https://player.vimeo.com/video/1252380283?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=91aa48f3cb",
@@ -43,10 +43,10 @@ window.ALBUMS = [
         "ratio": 1.7778,
         "caption": "",
         "ll": [
-          35.135,
-          138.623
+          34.972,
+          138.388
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "Shizuoka Station"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04386.jpg",
@@ -57,10 +57,10 @@ window.ALBUMS = [
         "settings": "36mm · f/4 · 1/800s · ISO 125",
         "date": "2026-11-29T10:04",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04493.jpg",
@@ -71,10 +71,10 @@ window.ALBUMS = [
         "settings": "32mm · f/4 · 1/800s · ISO 125",
         "date": "2026-11-29T10:17",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04639.jpg",
@@ -85,10 +85,10 @@ window.ALBUMS = [
         "settings": "37mm · f/4 · 1/800s · ISO 160",
         "date": "2026-11-29T10:42",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04706.jpg",
@@ -99,10 +99,10 @@ window.ALBUMS = [
         "settings": "57mm · f/4 · 1/800s · ISO 100",
         "date": "2026-11-29T10:51",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04707.jpg",
@@ -113,10 +113,10 @@ window.ALBUMS = [
         "settings": "56mm · f/4 · 1/800s · ISO 100",
         "date": "2026-11-29T10:51",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04711.jpg",
@@ -127,10 +127,10 @@ window.ALBUMS = [
         "settings": "55mm · f/4 · 1/800s · ISO 100",
         "date": "2026-11-29T10:53",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04713.jpg",
@@ -141,10 +141,10 @@ window.ALBUMS = [
         "settings": "105mm · f/5 · 1/800s · ISO 100",
         "date": "2026-11-29T10:54",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04723.jpg",
@@ -153,12 +153,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "41mm · f/4 · 1/800s · ISO 1000",
-        "date": "2026-11-29T14:18",
-        "ll": [
-          35.135,
-          138.623
-        ],
-        "place": "Fujikawa, Shizuoka"
+        "date": "2026-11-29T14:18"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04732.jpg",
@@ -167,12 +162,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "36mm · f/4 · 1/800s · ISO 400",
-        "date": "2026-11-29T14:30",
-        "ll": [
-          35.135,
-          138.623
-        ],
-        "place": "Fujikawa, Shizuoka"
+        "date": "2026-11-29T14:30"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04734.jpg",
@@ -181,12 +171,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "51mm · f/4 · 1/800s · ISO 500",
-        "date": "2026-11-29T14:31",
-        "ll": [
-          35.135,
-          138.623
-        ],
-        "place": "Fujikawa, Shizuoka"
+        "date": "2026-11-29T14:31"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04735.jpg",
@@ -195,12 +180,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "29mm · f/4 · 1/800s · ISO 500",
-        "date": "2026-11-29T14:32",
-        "ll": [
-          35.135,
-          138.623
-        ],
-        "place": "Fujikawa, Shizuoka"
+        "date": "2026-11-29T14:32"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04743.jpg",
@@ -211,10 +191,10 @@ window.ALBUMS = [
         "settings": "18mm · f/4 · 1/60s · ISO 1600",
         "date": "2026-11-29T17:31",
         "ll": [
-          35.135,
-          138.623
+          34.972,
+          138.388
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "Shizuoka Station"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0414.jpg",
@@ -224,10 +204,10 @@ window.ALBUMS = [
         "settings": "25.6mm · f/4.5 · 1/1000s · ISO 640",
         "date": "2026-10-17T10:25",
         "ll": [
-          35.135,
-          138.623
+          35.141,
+          138.619
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "Fujikawa Station"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0437.jpg",
@@ -237,10 +217,10 @@ window.ALBUMS = [
         "settings": "25.6mm · f/4.5 · 1/1000s · ISO 500",
         "date": "2026-10-17T11:09",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0524.jpg",
@@ -250,10 +230,10 @@ window.ALBUMS = [
         "settings": "21.263mm · f/5 · 1/1000s · ISO 640",
         "date": "2026-10-17T11:55",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "video": "https://player.vimeo.com/video/1252380911?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=32d1e56a49",
@@ -263,10 +243,10 @@ window.ALBUMS = [
         "ratio": 0.5624,
         "caption": "",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183513.jpg",
@@ -276,10 +256,10 @@ window.ALBUMS = [
         "settings": "13.2mm · f/4.6 · 1/200s · ISO 80",
         "date": "2026-11-29T10:28",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183526.jpg",
@@ -289,10 +269,10 @@ window.ALBUMS = [
         "settings": "6.7mm · f/3.7 · 1/800s · ISO 80",
         "date": "2026-11-29T10:51",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183527.jpg",
@@ -302,10 +282,10 @@ window.ALBUMS = [
         "settings": "6.7mm · f/4 · 1/800s · ISO 80",
         "date": "2026-11-29T10:51",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183535.jpg",
@@ -315,10 +295,10 @@ window.ALBUMS = [
         "settings": "12.5mm · f/5 · 1/1000s · ISO 80",
         "date": "2026-11-29T11:01",
         "ll": [
-          35.135,
-          138.623
+          35.13,
+          138.62
         ],
-        "place": "Fujikawa, Shizuoka"
+        "place": "35.13, 138.62"
       }
     ]
   },
@@ -326,7 +306,7 @@ window.ALBUMS = [
     "slug": "tokyo",
     "title": "Tokyo",
     "place": "",
-    "date": "2019-01",
+    "date": "2026-10",
     "note": "",
     "location": "Tokyo",
     "cover": "photos/tokyo/thumbs/DSC00030.jpg",
@@ -337,12 +317,11 @@ window.ALBUMS = [
         "caption": "",
         "camera": "Sony RX100 VII",
         "settings": "38.86mm · f/4 · 1/250s · ISO 100",
-        "date": "2019-01-01T00:45",
         "ll": [
-          35.677,
-          139.764
+          35.687,
+          139.7
         ],
-        "place": "Tokyo"
+        "place": "Shinjuku Southern Terrace"
       },
       {
         "src": "photos/tokyo/DSC00074.jpg",
@@ -350,12 +329,11 @@ window.ALBUMS = [
         "caption": "",
         "camera": "Sony RX100 VII",
         "settings": "16.21mm · f/8 · 1/640s · ISO 250",
-        "date": "2019-01-01T01:03",
         "ll": [
-          35.677,
-          139.764
+          35.687,
+          139.7
         ],
-        "place": "Tokyo"
+        "place": "Shinjuku Southern Terrace"
       },
       {
         "src": "photos/tokyo/DSC00088.jpg",
@@ -363,12 +341,11 @@ window.ALBUMS = [
         "caption": "",
         "camera": "Sony RX100 VII",
         "settings": "10.83mm · f/8 · 1/640s · ISO 640",
-        "date": "2019-01-01T01:06",
         "ll": [
-          35.677,
-          139.764
+          35.687,
+          139.7
         ],
-        "place": "Tokyo"
+        "place": "Shinjuku Southern Terrace"
       },
       {
         "src": "photos/tokyo/DSC00105.jpg",
@@ -376,12 +353,11 @@ window.ALBUMS = [
         "caption": "",
         "camera": "Sony RX100 VII",
         "settings": "15.59mm · f/8 · 1/500s · ISO 200",
-        "date": "2019-01-01T01:12",
         "ll": [
-          35.677,
-          139.764
+          35.687,
+          139.7
         ],
-        "place": "Tokyo"
+        "place": "Shinjuku Southern Terrace"
       },
       {
         "src": "photos/tokyo/DSC00221.jpg",
@@ -389,12 +365,11 @@ window.ALBUMS = [
         "caption": "",
         "camera": "Sony RX100 VII",
         "settings": "21.12mm · f/4 · 1/8s · ISO 3200",
-        "date": "2019-01-01T06:09",
         "ll": [
-          35.677,
-          139.764
+          35.724,
+          139.718
         ],
-        "place": "Tokyo"
+        "place": "Toden-Zoshigaya Station"
       },
       {
         "src": "photos/tokyo/DSC03753.jpg",
@@ -405,10 +380,10 @@ window.ALBUMS = [
         "settings": "23mm · f/9 · 1/125s · ISO 100",
         "date": "2026-11-16T12:21",
         "ll": [
-          35.677,
-          139.764
+          40.278,
+          -76.815
         ],
-        "place": "Tokyo"
+        "place": "Shinjuku Station"
       },
       {
         "src": "photos/tokyo/DSC03759.jpg",
@@ -419,10 +394,10 @@ window.ALBUMS = [
         "settings": "23mm · f/9 · 1/125s · ISO 100",
         "date": "2026-11-16T12:27",
         "ll": [
-          35.677,
-          139.764
+          40.278,
+          -76.815
         ],
-        "place": "Tokyo"
+        "place": "Shinjuku Station"
       },
       {
         "src": "photos/tokyo/DSC03763.jpg",
@@ -433,10 +408,10 @@ window.ALBUMS = [
         "settings": "23mm · f/6.3 · 1/200s · ISO 100",
         "date": "2026-11-16T12:30",
         "ll": [
-          35.677,
-          139.764
+          40.278,
+          -76.815
         ],
-        "place": "Tokyo"
+        "place": "Shinjuku Station"
       },
       {
         "src": "photos/tokyo/DSC03861.jpg",
@@ -447,10 +422,10 @@ window.ALBUMS = [
         "settings": "56mm · f/4 · 1/100s · ISO 6400",
         "date": "2026-11-19T16:50",
         "ll": [
-          35.677,
-          139.764
+          35.742,
+          139.731
         ],
-        "place": "Tokyo"
+        "place": "Shin-Koshinzuka Station"
       },
       {
         "src": "photos/tokyo/DSC03864.jpg",
@@ -461,10 +436,10 @@ window.ALBUMS = [
         "settings": "105mm · f/4 · 1/125s · ISO 6400",
         "date": "2026-11-19T16:51",
         "ll": [
-          35.677,
-          139.764
+          35.742,
+          139.731
         ],
-        "place": "Tokyo"
+        "place": "Shin-Koshinzuka Station"
       },
       {
         "src": "photos/tokyo/DSC03879.jpg",
@@ -475,10 +450,10 @@ window.ALBUMS = [
         "settings": "105mm · f/4 · 1/80s · ISO 6400",
         "date": "2026-11-19T17:01",
         "ll": [
-          35.677,
-          139.764
+          35.742,
+          139.731
         ],
-        "place": "Tokyo"
+        "place": "Shin-Koshinzuka Station"
       },
       {
         "src": "photos/tokyo/DSC04018.jpg",
@@ -487,12 +462,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "18mm · f/4 · 1/320s · ISO 800",
-        "date": "2026-11-23T14:15",
-        "ll": [
-          35.677,
-          139.764
-        ],
-        "place": "Tokyo"
+        "date": "2026-11-23T14:15"
       },
       {
         "src": "photos/tokyo/DSC04115.jpg",
@@ -501,12 +471,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "26mm · f/4 · 1/100s · ISO 100",
-        "date": "2026-11-23T16:19",
-        "ll": [
-          35.677,
-          139.764
-        ],
-        "place": "Tokyo"
+        "date": "2026-11-23T16:19"
       },
       {
         "src": "photos/tokyo/DSC04116.jpg",
@@ -515,12 +480,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "105mm · f/5 · 1/100s · ISO 100",
-        "date": "2026-11-23T16:19",
-        "ll": [
-          35.677,
-          139.764
-        ],
-        "place": "Tokyo"
+        "date": "2026-11-23T16:19"
       },
       {
         "src": "photos/tokyo/DSC04118.jpg",
@@ -529,12 +489,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "105mm · f/6.3 · 1/100s · ISO 100",
-        "date": "2026-11-23T16:20",
-        "ll": [
-          35.677,
-          139.764
-        ],
-        "place": "Tokyo"
+        "date": "2026-11-23T16:20"
       },
       {
         "src": "photos/tokyo/DSC04124.jpg",
@@ -543,12 +498,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "93mm · f/4 · 1/100s · ISO 250",
-        "date": "2026-11-23T16:21",
-        "ll": [
-          35.677,
-          139.764
-        ],
-        "place": "Tokyo"
+        "date": "2026-11-23T16:21"
       },
       {
         "src": "photos/tokyo/DSC04156.jpg",
@@ -557,12 +507,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "39mm · f/4 · 1/100s · ISO 320",
-        "date": "2026-11-23T16:26",
-        "ll": [
-          35.677,
-          139.764
-        ],
-        "place": "Tokyo"
+        "date": "2026-11-23T16:26"
       },
       {
         "src": "photos/tokyo/DSC04157.jpg",
@@ -571,12 +516,7 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "52mm · f/4 · 1/100s · ISO 160",
-        "date": "2026-11-23T16:27",
-        "ll": [
-          35.677,
-          139.764
-        ],
-        "place": "Tokyo"
+        "date": "2026-11-23T16:27"
       },
       {
         "src": "photos/tokyo/DSC04306.jpg",
@@ -587,10 +527,10 @@ window.ALBUMS = [
         "settings": "105mm · f/11 · 1/100s · ISO 100",
         "date": "2026-11-25T11:11",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04307.jpg",
@@ -601,10 +541,10 @@ window.ALBUMS = [
         "settings": "63mm · f/11 · 1/100s · ISO 100",
         "date": "2026-11-25T11:12",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04310.jpg",
@@ -615,10 +555,10 @@ window.ALBUMS = [
         "settings": "51mm · f/11 · 1/100s · ISO 100",
         "date": "2026-11-25T11:14",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04317.jpg",
@@ -629,10 +569,10 @@ window.ALBUMS = [
         "settings": "105mm · f/4.5 · 1/250s · ISO 100",
         "date": "2026-11-25T11:23",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04326.jpg",
@@ -643,10 +583,10 @@ window.ALBUMS = [
         "settings": "105mm · f/4.5 · 1/500s · ISO 100",
         "date": "2026-11-25T11:26",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04328.jpg",
@@ -657,10 +597,10 @@ window.ALBUMS = [
         "settings": "105mm · f/4.5 · 1/250s · ISO 100",
         "date": "2026-11-25T11:26",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04347.jpg",
@@ -671,10 +611,10 @@ window.ALBUMS = [
         "settings": "42mm · f/5 · 1/320s · ISO 100",
         "date": "2026-11-25T11:41",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04353.jpg",
@@ -685,10 +625,10 @@ window.ALBUMS = [
         "settings": "71mm · f/4 · 1/1600s · ISO 400",
         "date": "2026-11-25T11:43",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04362.jpg",
@@ -699,10 +639,10 @@ window.ALBUMS = [
         "settings": "73mm · f/4 · 1/1600s · ISO 250",
         "date": "2026-11-25T11:48",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/DSC04363.jpg",
@@ -713,10 +653,10 @@ window.ALBUMS = [
         "settings": "73mm · f/4 · 1/1600s · ISO 250",
         "date": "2026-11-25T11:48",
         "ll": [
-          35.677,
-          139.764
+          35.635,
+          139.741
         ],
-        "place": "Tokyo"
+        "place": "Takanawa Gateway Station"
       },
       {
         "src": "photos/tokyo/IMG_2687.jpg",
@@ -739,10 +679,10 @@ window.ALBUMS = [
         "settings": "9.6mm · f/7.1 · 1/200s · ISO 80",
         "date": "2026-11-27T11:35",
         "ll": [
-          35.677,
-          139.764
+          35.689,
+          139.692
         ],
-        "place": "Tokyo"
+        "place": "Tokyo Metropolitan Building"
       },
       {
         "src": "photos/tokyo/P1183409.jpg",
@@ -752,10 +692,10 @@ window.ALBUMS = [
         "settings": "12.5mm · f/6.3 · 1/320s · ISO 80",
         "date": "2026-11-27T11:42",
         "ll": [
-          35.677,
-          139.764
+          35.689,
+          139.692
         ],
-        "place": "Tokyo"
+        "place": "Tokyo Metropolitan Building"
       },
       {
         "src": "photos/tokyo/P1183412.jpg",
@@ -765,10 +705,10 @@ window.ALBUMS = [
         "settings": "13.2mm · f/6.3 · 1/320s · ISO 80",
         "date": "2026-11-27T11:46",
         "ll": [
-          35.677,
-          139.764
+          35.689,
+          139.692
         ],
-        "place": "Tokyo"
+        "place": "Tokyo Metropolitan Building"
       }
     ]
   }

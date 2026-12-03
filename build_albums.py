@@ -39,6 +39,9 @@ CAMERA_NAMES = {
     "DC-TZ99": "Panasonic Lumix TZ99",
 }
 
+# cameras whose clock is set wrong: their dates are hidden on the site
+IGNORE_DATE_CAMERAS = {"Sony RX100 VII"}
+
 
 def _ssl_ctx():
     try:
@@ -281,6 +284,8 @@ def main():
             m = dict(meta_cache.get(key, {}))
             item = {"src": key, "thumb": thumb.relative_to(ROOT).as_posix(),
                     "caption": caps.get(f.stem.lower(), "")}
+            if m.get("camera") in IGNORE_DATE_CAMERAS:
+                m.pop("date", None)
             for k in ("camera", "lens", "settings", "date"):
                 if m.get(k):
                     item[k] = m[k]

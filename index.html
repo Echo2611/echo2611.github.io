@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elena — photos</title>
+<meta name="description" content="Photos I took. Not a portfolio.">
+<style>
+  :root{
+    --bg:#0c0c0d; --bg2:#151517; --line:#26262a;
+    --text:#ecebe8; --muted:#8d8b87; --accent:#e8b86a;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Hiragino Sans","Noto Sans JP",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;min-height:100vh;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+
+  header{padding:clamp(40px,8vw,96px) 0 clamp(28px,5vw,56px)}
+  .name{font-size:clamp(28px,5vw,52px);font-weight:600;letter-spacing:-.02em}
+  .name a:hover{color:var(--accent)}
+  .tag{color:var(--muted);font-family:var(--mono);font-size:13px;margin-top:6px}
+
+  .meta{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
+
+  /* album grid */
+  .albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(14px,2vw,28px);padding-bottom:80px}
+  .album{display:block;cursor:pointer}
+  .album .cover{aspect-ratio:4/3;overflow:hidden;background:var(--bg2);border-radius:4px}
+  .album img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease,opacity .4s}
+  .album:hover img{transform:scale(1.035)}
+  .album h2{font-size:17px;font-weight:550;margin-top:12px}
+  .album .meta{margin-top:2px;display:flex;gap:8px;flex-wrap:wrap}
+  .album .meta span+span::before{content:'·';margin-right:8px}
+
+  /* album view */
+  .back{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:13px;color:var(--muted);margin-bottom:22px}
+  .back:hover{color:var(--accent)}
+  .album-head{padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:28px}
+  .album-head h1{font-size:clamp(26px,4vw,40px);font-weight:600;letter-spacing:-.015em}
+  .album-head p.note{color:var(--muted);max-width:60ch;margin-top:10px}
+  .photos{columns:3 300px;column-gap:clamp(10px,1.4vw,18px);padding-bottom:80px}
+  .photo{break-inside:avoid;margin-bottom:clamp(10px,1.4vw,18px);cursor:zoom-in}
+  .photo img{width:100%;display:block;border-radius:3px;background:var(--bg2);opacity:0;transition:opacity .5s}
+  .photo img.loaded{opacity:1}
+  .photo .cap{font-size:13px;color:var(--muted);margin-top:6px}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;background:#060607;display:none;z-index:50;user-select:none}
+  .lb.open{display:flex;flex-direction:column}
+  .lb-stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:56px clamp(8px,6vw,80px) 8px}
+  .lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:2px}
+  .lb-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(16px,4vw,40px) 22px}
+  .lb-cap{font-size:14px}
+  .lb-btn{position:absolute;background:none;border:0;color:var(--text);font-size:28px;cursor:pointer;padding:14px;opacity:.6;font-family:var(--sans)}
+  .lb-btn:hover{opacity:1;color:var(--accent)}
+  .lb-close{top:6px;right:10px}
+  .lb-prev{left:4px;top:50%;transform:translateY(-50%)}
+  .lb-next{right:4px;top:50%;transform:translateY(-50%)}
+  @media (hover:none){.lb-prev,.lb-next{display:none}}
+
+  footer{border-top:1px solid var(--line);padding:24px 0 40px}
+  .empty{color:var(--muted);padding:40px 0 120px;font-family:var(--mono);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="name"><a href="#">Elena</a></div>
+    <div class="tag">photos i took. not a portfolio.</div>
+  </header>
+  <main id="app"></main>
+  <footer class="meta" id="foot"></footer>
+</div>
+
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="lb-btn lb-close" data-act="close" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" data-act="prev" aria-label="Previous">‹</button>
+  <button class="lb-btn lb-next" data-act="next" aria-label="Next">›</button>
+  <div class="lb-stage"><img id="lb-img" alt=""></div>
+  <div class="lb-bar"><span class="lb-cap" id="lb-cap"></span><span class="meta" id="lb-count"></span></div>
+</div>
+
+<script src="albums.js"></script>
+<script>
+(function(){
+  var ALBUMS = (window.ALBUMS || []).slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
+  var app = document.getElementById('app');
+  var esc = function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+  var fmtDate = function(d){
+    if(!d) return '';
+    var p=d.split('-'), m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    return p[1] ? m[+p[1]-1]+' '+p[0] : p[0];
+  };
+  var total = ALBUMS.reduce(function(n,a){return n+a.photos.length},0);
+  document.getElementById('foot').textContent = ALBUMS.length+' albums · '+total+' photos';
+
+  function fadeIn(root){
+    root.querySelectorAll('img').forEach(function(img){
+      if(img.complete) img.classList.add('loaded');
+      else img.addEventListener('load',function(){img.classList.add('loaded')});
+    });
+  }
+
+  function home(){
+    document.title='Elena — photos';
+    if(!ALBUMS.length){app.innerHTML='<p class="empty">no albums yet — drop photos in originals/ and run build_albums.py</p>';return}
+    app.innerHTML='<section class="albums">'+ALBUMS.map(function(a){
+      var cover=a.cover||(a.photos[0]&&a.photos[0].src)||'';
+      return '<a class="album" href="#'+esc(a.slug)+'">'+
+        '<div class="cover"><img loading="lazy" src="'+esc(cover)+'" alt="'+esc(a.title)+'"></div>'+
+        '<h2>'+esc(a.title)+'</h2>'+
+        '<div class="meta">'+(a.place?'<span>'+esc(a.place)+'</span>':'')+
+        (a.date?'<span>'+fmtDate(a.date)+'</span>':'')+'<span>'+a.photos.length+' photos</span></div></a>';
+    }).join('')+'</section>';
+    window.scrollTo(0,0);
+  }
+
+  var current=null, idx=0;
+  function album(slug){
+    var a=ALBUMS.find(function(x){return x.slug===slug});
+    if(!a){home();return}
+    current=a;
+    document.title=a.title+' — Elena';
+    app.innerHTML='<a class="back" href="#">← all albums</a>'+
+      '<div class="album-head"><h1>'+esc(a.title)+'</h1>'+
+      '<div class="meta" style="margin-top:6px">'+[a.place,fmtDate(a.date),a.photos.length+' photos'].filter(Boolean).map(esc).join(' · ')+'</div>'+
+      (a.note?'<p class="note">'+esc(a.note)+'</p>':'')+'</div>'+
+      '<section class="photos">'+a.photos.map(function(p,i){
+        return '<figure class="photo" data-i="'+i+'"><img loading="lazy" src="'+esc(p.src)+'" alt="'+esc(p.caption||a.title)+'">'+
+          (p.caption?'<figcaption class="cap">'+esc(p.caption)+'</figcaption>':'')+'</figure>';
+      }).join('')+'</section>';
+    fadeIn(app);
+    window.scrollTo(0,0);
+  }
+
+  app.addEventListener('click',function(e){
+    var f=e.target.closest('.photo'); if(f) openLb(+f.dataset.i);
+  });
+
+  var lb=document.getElementById('lb'), lbImg=document.getElementById('lb-img');
+  function show(){
+    var p=current.photos[idx];
+    lbImg.src=p.src; lbImg.alt=p.caption||'';
+    document.getElementById('lb-cap').textContent=p.caption||'';
+    document.getElementById('lb-count').textContent=(idx+1)+' / '+current.photos.length;
+    var nx=current.photos[(idx+1)%current.photos.length]; if(nx) new Image().src=nx.src;
+  }
+  function openLb(i){idx=i;show();lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+  function closeLb(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+  function step(d){var n=current.photos.length;idx=(idx+d+n)%n;show()}
+  lb.addEventListener('click',function(e){
+    var act=e.target.dataset.act;
+    if(act==='close') closeLb(); else if(act==='prev') step(-1); else if(act==='next') step(1);
+    else if(e.target===lb||e.target.classList.contains('lb-stage')) closeLb();
+  });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') closeLb(); if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1);
+  });
+  var sx=null;
+  lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){
+    if(sx===null) return; var dx=e.changedTouches[0].clientX-sx;
+    if(Math.abs(dx)>50) step(dx<0?1:-1); sx=null;
+  });
+
+  function route(){
+    closeLb();
+    var slug=decodeURIComponent(location.hash.replace(/^#\/?/,''));
+    slug?album(slug):home();
+    fadeIn(app);
+  }
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+</body>
+</html>

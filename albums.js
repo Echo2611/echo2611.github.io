@@ -23,19 +23,6 @@ window.ALBUMS = [
         "place": "35.13, 138.62"
       },
       {
-        "video": "https://player.vimeo.com/video/1252381251?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=6c8f0bee93",
-        "provider": "vimeo",
-        "url": "https://vimeo.com/1252381251/6c8f0bee93",
-        "thumb": "https://i.vimeocdn.com/video/2233515661-52bddd651eed962518fb0a7d281659788224235d1c058446342b7d928a7fc8b5-d_1280?region=us",
-        "ratio": 1.7778,
-        "caption": "",
-        "ll": [
-          35.13,
-          138.62
-        ],
-        "place": "35.13, 138.62"
-      },
-      {
         "video": "https://player.vimeo.com/video/1252380283?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=91aa48f3cb",
         "provider": "vimeo",
         "url": "https://vimeo.com/1252380283/91aa48f3cb",

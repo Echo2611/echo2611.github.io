@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elena — photos</title>
-<meta name="description" content="Photos I took. Not a portfolio.">
+<title>Fotos en 日本</title>
+<meta name="description" content="Foticos de aca en Japón con mis camaras mega pro">
 <style>
   :root{
     --bg:#0c0c0d; --bg2:#151517; --line:#26262a;
@@ -79,8 +79,8 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="name"><a href="#">Elena</a></div>
-    <div class="tag">photos i took. not a portfolio.</div>
+    <div class="name"><a href="#">Fotos en 日本</a></div>
+    <div class="tag">Foticos de aca en Japón con mis camaras mega pro</div>
   </header>
   <main id="app"></main>
   <footer class="meta" id="foot"></footer>
@@ -122,7 +122,7 @@
   }
 
   function home(){
-    document.title='Elena — photos';
+    document.title='Fotos en 日本';
     if(!ALBUMS.length){app.innerHTML='<p class="empty">no albums yet — drop photos in originals/ and run build_albums.py</p>';return}
     app.innerHTML='<section class="albums">'+ALBUMS.map(function(a){
       var cover=a.cover||(a.photos[0]&&a.photos[0].src)||'';
@@ -140,7 +140,7 @@
     var a=ALBUMS.find(function(x){return x.slug===slug});
     if(!a){home();return}
     current=a;
-    document.title=a.title+' — Elena';
+    document.title=a.title+' — Fotos en 日本';
     app.innerHTML='<a class="back" href="#">← all albums</a>'+
       '<div class="album-head"><h1>'+esc(a.title)+'</h1>'+
       '<div class="meta" style="margin-top:6px">'+[a.place,fmtDate(a.date),counts(a)].filter(Boolean).map(esc).join(' · ')+'</div>'+

@@ -153,7 +153,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "41mm · f/4 · 1/800s · ISO 1000",
-        "date": "2026-11-29T14:18"
+        "date": "2026-11-29T14:18",
+        "ll": [
+          34.97,
+          138.38
+        ],
+        "place": "34.97, 138.38"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04732.jpg",
@@ -162,7 +167,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "36mm · f/4 · 1/800s · ISO 400",
-        "date": "2026-11-29T14:30"
+        "date": "2026-11-29T14:30",
+        "ll": [
+          34.97,
+          138.38
+        ],
+        "place": "34.97, 138.38"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04734.jpg",
@@ -171,7 +181,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "51mm · f/4 · 1/800s · ISO 500",
-        "date": "2026-11-29T14:31"
+        "date": "2026-11-29T14:31",
+        "ll": [
+          34.97,
+          138.38
+        ],
+        "place": "34.97, 138.38"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04735.jpg",
@@ -180,7 +195,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "29mm · f/4 · 1/800s · ISO 500",
-        "date": "2026-11-29T14:32"
+        "date": "2026-11-29T14:32",
+        "ll": [
+          34.97,
+          138.38
+        ],
+        "place": "34.97, 138.38"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04743.jpg",
@@ -462,7 +482,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "18mm · f/4 · 1/320s · ISO 800",
-        "date": "2026-11-23T14:15"
+        "date": "2026-11-23T14:15",
+        "ll": [
+          35.75,
+          139.72
+        ],
+        "place": "35.75, 139.72"
       },
       {
         "src": "photos/tokyo/DSC04115.jpg",
@@ -471,7 +496,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "26mm · f/4 · 1/100s · ISO 100",
-        "date": "2026-11-23T16:19"
+        "date": "2026-11-23T16:19",
+        "ll": [
+          35.75,
+          139.72
+        ],
+        "place": "35.75, 139.72"
       },
       {
         "src": "photos/tokyo/DSC04116.jpg",
@@ -480,7 +510,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "105mm · f/5 · 1/100s · ISO 100",
-        "date": "2026-11-23T16:19"
+        "date": "2026-11-23T16:19",
+        "ll": [
+          35.75,
+          139.72
+        ],
+        "place": "35.75, 139.72"
       },
       {
         "src": "photos/tokyo/DSC04118.jpg",
@@ -489,7 +524,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "105mm · f/6.3 · 1/100s · ISO 100",
-        "date": "2026-11-23T16:20"
+        "date": "2026-11-23T16:20",
+        "ll": [
+          35.75,
+          139.72
+        ],
+        "place": "35.75, 139.72"
       },
       {
         "src": "photos/tokyo/DSC04124.jpg",
@@ -498,7 +538,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "93mm · f/4 · 1/100s · ISO 250",
-        "date": "2026-11-23T16:21"
+        "date": "2026-11-23T16:21",
+        "ll": [
+          35.75,
+          139.72
+        ],
+        "place": "35.75, 139.72"
       },
       {
         "src": "photos/tokyo/DSC04156.jpg",
@@ -507,7 +552,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "39mm · f/4 · 1/100s · ISO 320",
-        "date": "2026-11-23T16:26"
+        "date": "2026-11-23T16:26",
+        "ll": [
+          35.75,
+          139.72
+        ],
+        "place": "35.75, 139.72"
       },
       {
         "src": "photos/tokyo/DSC04157.jpg",
@@ -516,7 +566,12 @@ window.ALBUMS = [
         "camera": "Sony α6400",
         "lens": "E PZ 18-105mm F4 G OSS",
         "settings": "52mm · f/4 · 1/100s · ISO 160",
-        "date": "2026-11-23T16:27"
+        "date": "2026-11-23T16:27",
+        "ll": [
+          35.75,
+          139.72
+        ],
+        "place": "35.75, 139.72"
       },
       {
         "src": "photos/tokyo/DSC04306.jpg",

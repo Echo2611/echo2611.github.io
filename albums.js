@@ -6,7 +6,7 @@ window.ALBUMS = [
     "place": "",
     "date": "2026-10",
     "note": "",
-    "location": "Fuji, Shizuoka",
+    "location": "Fujikawa, Shizuoka",
     "cover": "photos/shizuoka-fujikawa/thumbs/DSC04386.jpg",
     "photos": [
       {
@@ -17,10 +17,10 @@ window.ALBUMS = [
         "ratio": 1.7778,
         "caption": "",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "video": "https://player.vimeo.com/video/1252381251?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=6c8f0bee93",
@@ -30,10 +30,10 @@ window.ALBUMS = [
         "ratio": 1.7778,
         "caption": "",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "video": "https://player.vimeo.com/video/1252380283?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=91aa48f3cb",
@@ -43,10 +43,10 @@ window.ALBUMS = [
         "ratio": 1.7778,
         "caption": "",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04386.jpg",
@@ -57,10 +57,10 @@ window.ALBUMS = [
         "settings": "36mm · f/4 · 1/800s · ISO 125",
         "date": "2026-11-29T10:04",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04493.jpg",
@@ -71,10 +71,10 @@ window.ALBUMS = [
         "settings": "32mm · f/4 · 1/800s · ISO 125",
         "date": "2026-11-29T10:17",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04639.jpg",
@@ -85,10 +85,10 @@ window.ALBUMS = [
         "settings": "37mm · f/4 · 1/800s · ISO 160",
         "date": "2026-11-29T10:42",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04706.jpg",
@@ -99,10 +99,10 @@ window.ALBUMS = [
         "settings": "57mm · f/4 · 1/800s · ISO 100",
         "date": "2026-11-29T10:51",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04707.jpg",
@@ -113,10 +113,10 @@ window.ALBUMS = [
         "settings": "56mm · f/4 · 1/800s · ISO 100",
         "date": "2026-11-29T10:51",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04711.jpg",
@@ -127,10 +127,10 @@ window.ALBUMS = [
         "settings": "55mm · f/4 · 1/800s · ISO 100",
         "date": "2026-11-29T10:53",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04713.jpg",
@@ -141,10 +141,10 @@ window.ALBUMS = [
         "settings": "105mm · f/5 · 1/800s · ISO 100",
         "date": "2026-11-29T10:54",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04723.jpg",
@@ -155,10 +155,10 @@ window.ALBUMS = [
         "settings": "41mm · f/4 · 1/800s · ISO 1000",
         "date": "2026-11-29T14:18",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04732.jpg",
@@ -169,10 +169,10 @@ window.ALBUMS = [
         "settings": "36mm · f/4 · 1/800s · ISO 400",
         "date": "2026-11-29T14:30",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04734.jpg",
@@ -183,10 +183,10 @@ window.ALBUMS = [
         "settings": "51mm · f/4 · 1/800s · ISO 500",
         "date": "2026-11-29T14:31",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04735.jpg",
@@ -197,10 +197,10 @@ window.ALBUMS = [
         "settings": "29mm · f/4 · 1/800s · ISO 500",
         "date": "2026-11-29T14:32",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04743.jpg",
@@ -211,10 +211,10 @@ window.ALBUMS = [
         "settings": "18mm · f/4 · 1/60s · ISO 1600",
         "date": "2026-11-29T17:31",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0414.jpg",
@@ -224,10 +224,10 @@ window.ALBUMS = [
         "settings": "25.6mm · f/4.5 · 1/1000s · ISO 640",
         "date": "2026-10-17T10:25",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0437.jpg",
@@ -237,10 +237,10 @@ window.ALBUMS = [
         "settings": "25.6mm · f/4.5 · 1/1000s · ISO 500",
         "date": "2026-10-17T11:09",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0524.jpg",
@@ -250,10 +250,10 @@ window.ALBUMS = [
         "settings": "21.263mm · f/5 · 1/1000s · ISO 640",
         "date": "2026-10-17T11:55",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "video": "https://player.vimeo.com/video/1252380911?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=32d1e56a49",
@@ -263,10 +263,10 @@ window.ALBUMS = [
         "ratio": 0.5624,
         "caption": "",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183513.jpg",
@@ -276,10 +276,10 @@ window.ALBUMS = [
         "settings": "13.2mm · f/4.6 · 1/200s · ISO 80",
         "date": "2026-11-29T10:28",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183526.jpg",
@@ -289,10 +289,10 @@ window.ALBUMS = [
         "settings": "6.7mm · f/3.7 · 1/800s · ISO 80",
         "date": "2026-11-29T10:51",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183527.jpg",
@@ -302,10 +302,10 @@ window.ALBUMS = [
         "settings": "6.7mm · f/4 · 1/800s · ISO 80",
         "date": "2026-11-29T10:51",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183535.jpg",
@@ -315,10 +315,10 @@ window.ALBUMS = [
         "settings": "12.5mm · f/5 · 1/1000s · ISO 80",
         "date": "2026-11-29T11:01",
         "ll": [
-          35.363,
-          138.731
+          35.135,
+          138.623
         ],
-        "place": "Fuji, Shizuoka"
+        "place": "Fujikawa, Shizuoka"
       }
     ]
   },

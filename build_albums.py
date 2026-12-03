@@ -115,9 +115,16 @@ def exif_info(img):
     return out
 
 
+def place_name(q):
+    """'Fujikawa Bridge | 35.135, 138.623' -> 'Fujikawa Bridge'"""
+    return (q or "").split("|")[0].strip()
+
+
 def geocode(q, cache):
-    """place name or 'lat, lon' -> [lat, lon] (approximate)"""
+    """place name, 'lat, lon', or 'Name | lat, lon' -> [lat, lon] (approximate)"""
     q = (q or "").strip()
+    if "|" in q:
+        q = q.split("|", 1)[1].strip()
     if not q:
         return None
     m = re.match(r"^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$", q)
@@ -281,7 +288,7 @@ def main():
             ll = geocode(own, geo_cache) if own else (m.get("gps") or album_ll)
             if ll:
                 item["ll"] = ll
-                item["place"] = own or ("" if m.get("gps") and not album_place else album_place)
+                item["place"] = place_name(own or ("" if m.get("gps") and not album_place else album_place))
             photos.append((f.name.lower(), item))
         linked = set()
         for i, (key, url) in enumerate(links):
@@ -302,7 +309,7 @@ def main():
             own = places.get(stem, "")
             ll = geocode(own, geo_cache) if own else album_ll
             if ll:
-                vitem["ll"], vitem["place"] = ll, own or album_place
+                vitem["ll"], vitem["place"] = ll, place_name(own or album_place)
             photos.append((sort_key, vitem))
         for v in local_videos:
             if v.name not in linked:
@@ -320,7 +327,7 @@ def main():
             "place": info.get("place", ""),
             "date": info.get("date", "") or (dates[0][:7] if dates else ""),
             "note": info.get("note", ""),
-            "location": album_place,
+            "location": place_name(album_place),
             "cover": cover,
             "photos": photos,
         })

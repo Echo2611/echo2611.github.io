@@ -88,7 +88,23 @@
   .player .ph button{background:none;border:0;color:var(--muted);font-size:16px;cursor:pointer;padding:0 4px}
   .player .ph button:hover{color:var(--accent)}
   .player iframe{display:block;width:100%;height:360px;border:0;border-radius:8px;background:transparent}
-  .themes{margin-left:12px!important}
+  .themes{margin-left:12px!important;position:relative}
+  .music-btn{position:relative}
+  .hint{position:absolute;bottom:calc(100% + 9px);left:50%;transform:translateX(-50%);white-space:nowrap;pointer-events:none;
+    font:11px var(--mono);color:var(--accent);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:3px 9px;z-index:5;transition:opacity .3s}
+  .hint::after{content:'';position:absolute;top:100%;left:50%;margin-left:-5px;border:5px solid transparent;border-top-color:var(--line)}
+  .hint.seen{opacity:0}
+  @media (prefers-reduced-motion:no-preference){.hint:not(.seen){animation:bob 1.8s ease-in-out infinite}}
+  @keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-4px)}}
+  @keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+  @media (max-width:560px){
+    #hint-music{left:auto;right:0;transform:none}
+    #hint-music::after{left:auto;right:22px}
+    #hint-themes{left:0;transform:none}
+    .themes{margin-top:30px}
+    #hint-themes::after{left:16px;margin-left:0}
+    #hint-music:not(.seen),#hint-themes:not(.seen){animation-name:bob2}
+  }
   .meta{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
 
   .albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(14px,2vw,28px);padding-bottom:80px}
@@ -170,8 +186,8 @@
     <div class="tag">Foticos de aca en Japón con mis camaras mega pro</div>
   </header>
   <nav><a href="#" id="nav-albums">álbumes</a><a href="#mapa" id="nav-map">mapa</a>
-    <button type="button" class="music-btn" id="music-btn" aria-label="Música" aria-expanded="false"><span class="eq"><i></i><i></i><i></i></span>música</button>
-    <div class="themes" id="themes"><span class="label" id="theme-name"></span></div></nav>
+    <button type="button" class="music-btn" id="music-btn" aria-label="Música" aria-expanded="false"><span class="eq"><i></i><i></i><i></i></span>música<span class="hint" id="hint-music">click me ♪(´ε｀ )</span></button>
+    <div class="themes" id="themes"><span class="hint" id="hint-themes">click me (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧</span><span class="label" id="theme-name"></span></div></nav>
   <main id="app"></main>
   <footer class="meta"><span id="foot"></span><span class="credit"> · trenes: <a href="https://www.irasutoya.com/" target="_blank" rel="noopener">いらすとや</a></span></footer>
 </div>
@@ -390,6 +406,16 @@
   }
   setTheme(curTheme);
 
+  /* ---------- "click me" hints: hide for good once used ---------- */
+  function hintSeen(id){
+    var h=document.getElementById('hint-'+id); if(h) h.classList.add('seen');
+    try{localStorage.setItem('hint-'+id,'1')}catch(e){}
+  }
+  ['music','themes'].forEach(function(id){
+    try{if(localStorage.getItem('hint-'+id)) document.getElementById('hint-'+id).classList.add('seen')}catch(e){}
+  });
+  themesEl.addEventListener('click',function(e){if(e.target.closest('button')) hintSeen('themes')});
+
   /* ---------- music ---------- */
   var PLAYLIST='https://embed.music.apple.com/jp/playlist/%E3%83%A2%E3%83%B3%E3%83%80%E3%83%BC/pl.u-zPyLmVPTe1e9rYZ?l=en';
   var player=document.getElementById('player'), mBtn=document.getElementById('music-btn'), loaded=false;
@@ -404,7 +430,7 @@
     player.classList.toggle('open',open); player.setAttribute('aria-hidden',open?'false':'true');
     mBtn.classList.toggle('on',open); mBtn.setAttribute('aria-expanded',open?'true':'false');
   }
-  mBtn.addEventListener('click',function(){togglePlayer(!player.classList.contains('open'))});
+  mBtn.addEventListener('click',function(){hintSeen('music');togglePlayer(!player.classList.contains('open'))});
   document.getElementById('player-close').addEventListener('click',function(){togglePlayer(false)});
 
   /* ---------- map ---------- */

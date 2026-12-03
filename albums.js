@@ -400,8 +400,8 @@ window.ALBUMS = [
         "settings": "23mm · f/9 · 1/125s · ISO 100",
         "date": "2026-11-16T12:21",
         "ll": [
-          40.278,
-          -76.815
+          35.688,
+          139.699
         ],
         "place": "Shinjuku Station"
       },
@@ -414,8 +414,8 @@ window.ALBUMS = [
         "settings": "23mm · f/9 · 1/125s · ISO 100",
         "date": "2026-11-16T12:27",
         "ll": [
-          40.278,
-          -76.815
+          35.688,
+          139.699
         ],
         "place": "Shinjuku Station"
       },
@@ -428,8 +428,8 @@ window.ALBUMS = [
         "settings": "23mm · f/6.3 · 1/200s · ISO 100",
         "date": "2026-11-16T12:30",
         "ll": [
-          40.278,
-          -76.815
+          35.688,
+          139.699
         ],
         "place": "Shinjuku Station"
       },

@@ -42,6 +42,9 @@ CAMERA_NAMES = {
 # cameras whose clock is set wrong: their dates are hidden on the site
 IGNORE_DATE_CAMERAS = {"Sony RX100 VII"}
 
+# place names are only looked up inside these countries ("" = anywhere), e.g. "jp,co"
+GEO_COUNTRIES = "jp"
+
 
 def _ssl_ctx():
     try:
@@ -138,6 +141,8 @@ def geocode(q, cache):
     try:
         time.sleep(1.1)  # be polite to OpenStreetMap's free geocoder
         url = "https://nominatim.openstreetmap.org/search?format=json&limit=1&q=" + urllib.parse.quote(q)
+        if GEO_COUNTRIES:
+            url += "&countrycodes=" + GEO_COUNTRIES
         req = urllib.request.Request(url, headers={"User-Agent": "echo2611-photo-site/1.0"})
         with urllib.request.urlopen(req, timeout=15, context=_ssl_ctx()) as r:
             res = json.load(r)

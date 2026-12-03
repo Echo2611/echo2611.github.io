@@ -18,14 +18,17 @@
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
 
-  header{padding:clamp(40px,8vw,96px) 0 clamp(28px,5vw,56px)}
+  header{padding:clamp(40px,8vw,96px) 0 clamp(20px,3vw,32px)}
   .name{font-size:clamp(28px,5vw,52px);font-weight:600;letter-spacing:-.02em}
   .name a:hover{color:var(--accent)}
   .tag{color:var(--muted);font-family:var(--mono);font-size:13px;margin-top:6px}
+  nav{display:flex;gap:22px;margin:0 0 clamp(24px,4vw,44px);border-bottom:1px solid var(--line)}
+  nav a{font-family:var(--mono);font-size:13px;color:var(--muted);padding:10px 0;border-bottom:2px solid transparent;margin-bottom:-1px}
+  nav a:hover{color:var(--text)}
+  nav a.on{color:var(--text);border-color:var(--accent)}
 
   .meta{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
 
-  /* album grid */
   .albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(14px,2vw,28px);padding-bottom:80px}
   .album{display:block;cursor:pointer}
   .album .cover{aspect-ratio:4/3;overflow:hidden;background:var(--bg2);border-radius:4px}
@@ -35,7 +38,6 @@
   .album .meta{margin-top:2px;display:flex;gap:8px;flex-wrap:wrap}
   .album .meta span+span::before{content:'·';margin-right:8px}
 
-  /* album view */
   .back{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:13px;color:var(--muted);margin-bottom:22px}
   .back:hover{color:var(--accent)}
   .album-head{padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:28px}
@@ -52,25 +54,45 @@
   .play span{width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;transition:transform .2s,background .2s}
   .play span::after{content:'';margin-left:4px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}
   .photo:hover .play span{transform:scale(1.08);background:rgba(0,0,0,.75)}
-  .lb-frame{width:min(100%,calc((100vh - 150px) * var(--r,1.7778)));aspect-ratio:var(--r,1.7778);display:none}
-  .lb-frame iframe{width:100%;height:100%;border:0;display:block}
-  .lb.is-video .lb-frame{display:block}
-  .lb.is-video #lb-img{display:none}
+
+  /* map */
+  #map{height:min(72vh,720px);border-radius:6px;overflow:hidden;background:var(--bg2);margin-bottom:16px}
+  .map-note{color:var(--muted);font-family:var(--mono);font-size:12px;padding-bottom:80px}
+  .pin{width:46px;height:46px;border-radius:50%;border:2px solid var(--accent);background:var(--bg2) center/cover;box-shadow:0 2px 10px rgba(0,0,0,.6);position:relative}
+  .pin b{position:absolute;right:-6px;top:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--accent);color:#111;font:600 11px/20px var(--sans);text-align:center}
+  .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#1a1a1c!important;color:var(--text)!important;border-radius:6px!important}
+  .leaflet-popup-content{margin:12px!important;width:auto!important}
+  .pop h3{font-size:14px;font-weight:600;margin-bottom:2px}
+  .pop .meta{margin-bottom:8px}
+  .pop .grid{display:grid;grid-template-columns:repeat(4,56px);gap:4px;max-height:244px;overflow:auto}
+  .pop .grid a{display:block;width:56px;height:56px;border-radius:3px;background:var(--bg2) center/cover;position:relative}
+  .pop .grid a.v::after{content:'▶';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;text-shadow:0 1px 4px #000}
+  .leaflet-container a.leaflet-popup-close-button{color:var(--muted)!important}
+  .leaflet-control-attribution{background:rgba(12,12,13,.7)!important;color:var(--muted)!important}
+  .leaflet-control-attribution a{color:var(--muted)!important}
 
   /* lightbox */
-  .lb{position:fixed;inset:0;background:#060607;display:none;z-index:50;user-select:none}
+  .lb{position:fixed;inset:0;background:#060607;display:none;z-index:1000;user-select:none}
   .lb.open{display:flex;flex-direction:column}
   .lb-stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:56px clamp(8px,6vw,80px) 8px}
   .lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:2px}
-  .lb-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(16px,4vw,40px) 22px}
+  .lb-bar{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:14px clamp(16px,4vw,40px) 22px}
   .lb-cap{font-size:14px}
-  .lb-btn{position:absolute;background:none;border:0;color:var(--text);font-size:28px;cursor:pointer;padding:14px;opacity:.6;font-family:var(--sans)}
+  .lb-info{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:4px;line-height:1.7}
+  .lb-info .cam{color:var(--text)}
+  .lb-info a{border-bottom:1px dotted var(--muted)}
+  .lb-info a:hover{color:var(--accent);border-color:var(--accent)}
+  .lb-btn{position:absolute;background:none;border:0;color:var(--text);font-size:28px;cursor:pointer;padding:14px;opacity:.6;font-family:var(--sans);z-index:2}
   .lb-btn:hover{opacity:1;color:var(--accent)}
   .lb-close{top:6px;right:10px}
   .lb-prev{left:4px;top:50%;transform:translateY(-50%)}
   .lb-next{right:4px;top:50%;transform:translateY(-50%)}
   @media (hover:none){.lb-prev,.lb-next{display:none}}
   @media (hover:none){.lb.is-video .lb-prev,.lb.is-video .lb-next{display:block}}
+  .lb-frame{width:min(100%,calc((100vh - 170px) * var(--r,1.7778)));aspect-ratio:var(--r,1.7778);display:none}
+  .lb-frame iframe{width:100%;height:100%;border:0;display:block}
+  .lb.is-video .lb-frame{display:block}
+  .lb.is-video #lb-img{display:none}
 
   footer{border-top:1px solid var(--line);padding:24px 0 40px}
   .empty{color:var(--muted);padding:40px 0 120px;font-family:var(--mono);font-size:14px}
@@ -82,16 +104,17 @@
     <div class="name"><a href="#">Fotos en 日本</a></div>
     <div class="tag">Foticos de aca en Japón con mis camaras mega pro</div>
   </header>
+  <nav><a href="#" id="nav-albums">álbumes</a><a href="#mapa" id="nav-map">mapa</a></nav>
   <main id="app"></main>
   <footer class="meta" id="foot"></footer>
 </div>
 
 <div class="lb" id="lb" aria-hidden="true">
-  <button class="lb-btn lb-close" data-act="close" aria-label="Close">✕</button>
-  <button class="lb-btn lb-prev" data-act="prev" aria-label="Previous">‹</button>
-  <button class="lb-btn lb-next" data-act="next" aria-label="Next">›</button>
+  <button class="lb-btn lb-close" data-act="close" aria-label="Cerrar">✕</button>
+  <button class="lb-btn lb-prev" data-act="prev" aria-label="Anterior">‹</button>
+  <button class="lb-btn lb-next" data-act="next" aria-label="Siguiente">›</button>
   <div class="lb-stage"><img id="lb-img" alt=""><div class="lb-frame" id="lb-frame"></div></div>
-  <div class="lb-bar"><span class="lb-cap" id="lb-cap"></span><span class="meta" id="lb-count"></span></div>
+  <div class="lb-bar"><div><div class="lb-cap" id="lb-cap"></div><div class="lb-info" id="lb-info"></div></div><span class="meta" id="lb-count"></span></div>
 </div>
 
 <script src="albums.js"></script>
@@ -100,19 +123,25 @@
   var ALBUMS = (window.ALBUMS || []).slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'')});
   var app = document.getElementById('app');
   var esc = function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+  var MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
   var fmtDate = function(d){
     if(!d) return '';
-    var p=d.split('-'), m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-    return p[1] ? m[+p[1]-1]+' '+p[0] : p[0];
+    var p=d.split('-');
+    return p[1] ? MES[+p[1]-1]+' '+p[0] : p[0];
+  };
+  var fmtTaken = function(d){
+    var m=/^(\d{4})-(\d\d)-(\d\d)T(\d\d:\d\d)/.exec(d||''); if(!m) return '';
+    return (+m[3])+' '+MES[+m[2]-1]+' '+m[1]+', '+m[4];
   };
   var isVid = function(p){return !!p.video};
+  var plural = function(n,a,b){return n+' '+(n===1?a:b)};
   var counts = function(a){
     var v=a.photos.filter(isVid).length, ph=a.photos.length-v;
-    return [ph?ph+(ph===1?' photo':' photos'):'', v?v+(v===1?' video':' videos'):''].filter(Boolean).join(' · ');
+    return [ph?plural(ph,'foto','fotos'):'', v?plural(v,'video','videos'):''].filter(Boolean).join(' · ');
   };
   var totP=0, totV=0;
   ALBUMS.forEach(function(a){a.photos.forEach(function(p){isVid(p)?totV++:totP++})});
-  document.getElementById('foot').textContent = ALBUMS.length+' albums · '+totP+' photos'+(totV?' · '+totV+' videos':'');
+  document.getElementById('foot').textContent = plural(ALBUMS.length,'álbum','álbumes')+' · '+plural(totP,'foto','fotos')+(totV?' · '+plural(totV,'video','videos'):'');
 
   function fadeIn(root){
     root.querySelectorAll('img').forEach(function(img){
@@ -120,30 +149,34 @@
       else img.addEventListener('load',function(){img.classList.add('loaded')});
     });
   }
+  function setNav(which){
+    document.getElementById('nav-albums').className = which==='albums'?'on':'';
+    document.getElementById('nav-map').className = which==='map'?'on':'';
+  }
 
   function home(){
     document.title='Fotos en 日本';
-    if(!ALBUMS.length){app.innerHTML='<p class="empty">no albums yet — drop photos in originals/ and run build_albums.py</p>';return}
+    setNav('albums');
+    if(!ALBUMS.length){app.innerHTML='<p class="empty">todavía no hay álbumes</p>';return}
     app.innerHTML='<section class="albums">'+ALBUMS.map(function(a){
-      var cover=a.cover||(a.photos[0]&&a.photos[0].src)||'';
+      var cover=a.cover||(a.photos[0]&&(a.photos[0].thumb||a.photos[0].src))||'';
+      var place=a.place||(/^\s*-?[\d.]+\s*,/.test(a.location||'')?'':a.location);
       return '<a class="album" href="#'+esc(a.slug)+'">'+
         '<div class="cover"><img loading="lazy" src="'+esc(cover)+'" alt="'+esc(a.title)+'"></div>'+
         '<h2>'+esc(a.title)+'</h2>'+
-        '<div class="meta">'+(a.place?'<span>'+esc(a.place)+'</span>':'')+
+        '<div class="meta">'+(place?'<span>'+esc(place)+'</span>':'')+
         (a.date?'<span>'+fmtDate(a.date)+'</span>':'')+'<span>'+counts(a)+'</span></div></a>';
     }).join('')+'</section>';
-    window.scrollTo(0,0);
   }
 
   var current=null, idx=0;
-  function album(slug){
-    var a=ALBUMS.find(function(x){return x.slug===slug});
-    if(!a){home();return}
+  function album(a){
     current=a;
     document.title=a.title+' — Fotos en 日本';
-    app.innerHTML='<a class="back" href="#">← all albums</a>'+
+    setNav('albums');
+    app.innerHTML='<a class="back" href="#">← todos los álbumes</a>'+
       '<div class="album-head"><h1>'+esc(a.title)+'</h1>'+
-      '<div class="meta" style="margin-top:6px">'+[a.place,fmtDate(a.date),counts(a)].filter(Boolean).map(esc).join(' · ')+'</div>'+
+      '<div class="meta" style="margin-top:6px">'+[a.place||(/^\s*-?[\d.]+\s*,/.test(a.location||'')?'':a.location),fmtDate(a.date),counts(a)].filter(Boolean).map(esc).join(' · ')+'</div>'+
       (a.note?'<p class="note">'+esc(a.note)+'</p>':'')+'</div>'+
       '<section class="photos">'+a.photos.map(function(p,i){
         var media = isVid(p)
@@ -151,20 +184,86 @@
               ? '<img loading="lazy" src="'+esc(p.thumb)+'" alt="'+esc(p.caption||'Video')+'">'
               : '<div class="ph" style="aspect-ratio:'+(+p.ratio||1.7778)+'"></div>')+
             '<div class="play"><span></span></div></div>'
-          : '<img loading="lazy" src="'+esc(p.src)+'" alt="'+esc(p.caption||a.title)+'">';
+          : '<img loading="lazy" src="'+esc(p.thumb||p.src)+'" alt="'+esc(p.caption||a.title)+'">';
         return '<figure class="photo" data-i="'+i+'">'+media+
           (p.caption?'<figcaption class="cap">'+esc(p.caption)+'</figcaption>':'')+'</figure>';
       }).join('')+'</section>';
     fadeIn(app);
-    window.scrollTo(0,0);
   }
 
+  /* ---------- map ---------- */
+  var leafletReady=null, mapObj=null;
+  function loadLeaflet(){
+    if(leafletReady) return leafletReady;
+    leafletReady=new Promise(function(res,rej){
+      var css=document.createElement('link'); css.rel='stylesheet';
+      css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'; document.head.appendChild(css);
+      var js=document.createElement('script'); js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+      js.onload=res; js.onerror=rej; document.head.appendChild(js);
+    });
+    return leafletReady;
+  }
+  function mapView(){
+    document.title='Mapa — Fotos en 日本';
+    setNav('map');
+    var groups={}, n=0;
+    ALBUMS.forEach(function(a){a.photos.forEach(function(p,i){
+      if(!p.ll) return; n++;
+      var k=p.ll[0].toFixed(2)+','+p.ll[1].toFixed(2);   // ~1 km groups
+      (groups[k]=groups[k]||{ll:p.ll,items:[],places:{}}).items.push({a:a,p:p,i:i});
+      if(p.place) groups[k].places[p.place]=1;
+    })});
+    app.innerHTML='<div id="map"></div><p class="map-note">'+
+      (n?'ubicaciones aproximadas · '+plural(n,'foto','fotos')+' en el mapa':'todavía no hay ubicaciones — agrega <b>location:</b> en album.txt')+'</p>';
+    if(!n) return;
+    loadLeaflet().then(function(){
+      if(mapObj){mapObj.remove();mapObj=null}
+      var el=document.getElementById('map'); if(!el) return;
+      mapObj=L.map(el,{scrollWheelZoom:true,worldCopyJump:true});
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
+        maxZoom:19,subdomains:'abcd',
+        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+      }).addTo(mapObj);
+      var bounds=[];
+      Object.keys(groups).forEach(function(k){
+        var g=groups[k], first=g.items.find(function(x){return x.p.thumb})||g.items[0];
+        var icon=L.divIcon({className:'',iconSize:[46,46],iconAnchor:[23,23],popupAnchor:[0,-24],
+          html:'<div class="pin" style="background-image:url(\''+esc(first.p.thumb||'')+'\')">'+(g.items.length>1?'<b>'+g.items.length+'</b>':'')+'</div>'});
+        var albumsHere={}; g.items.forEach(function(x){albumsHere[x.a.title]=1});
+        var named=Object.keys(g.places).filter(function(x){return !/^\s*-?[\d.]+\s*,\s*-?[\d.]+\s*$/.test(x)});
+        var title=named[0]||Object.keys(albumsHere).join(', ');
+        var html='<div class="pop"><h3>'+esc(title)+'</h3><div class="meta">'+(named[0]?esc(Object.keys(albumsHere).join(', '))+' · ':'')+g.items.length+'</div><div class="grid">'+
+          g.items.map(function(x){
+            return '<a href="#'+esc(x.a.slug)+'" data-slug="'+esc(x.a.slug)+'" data-i="'+x.i+'" class="'+(isVid(x.p)?'v':'')+'" style="background-image:url(\''+esc(x.p.thumb||'')+'\')" title="'+esc(x.p.caption||'')+'"></a>';
+          }).join('')+'</div></div>';
+        L.marker(g.ll,{icon:icon}).addTo(mapObj).bindPopup(html,{maxWidth:280});
+        bounds.push(g.ll);
+      });
+      if(bounds.length===1) mapObj.setView(bounds[0],12); else mapObj.fitBounds(bounds,{padding:[50,50],maxZoom:13});
+    }).catch(function(){
+      document.getElementById('map').outerHTML='<p class="empty">no se pudo cargar el mapa</p>';
+    });
+  }
+  var pendingOpen=null;
   app.addEventListener('click',function(e){
+    var t=e.target.closest('.pop .grid a');
+    if(t){e.preventDefault(); pendingOpen=+t.dataset.i; location.hash=t.dataset.slug; return}
     var f=e.target.closest('.photo'); if(f) openLb(+f.dataset.i);
   });
 
+  /* ---------- lightbox ---------- */
   var lb=document.getElementById('lb'), lbImg=document.getElementById('lb-img'), lbFrame=document.getElementById('lb-frame');
   function stopVideo(){lbFrame.innerHTML='';lb.classList.remove('is-video')}
+  function infoHtml(p){
+    var lines=[];
+    var cam=[p.camera,p.lens].filter(Boolean).map(esc).join(' · ');
+    if(cam) lines.push('<span class="cam">'+cam+'</span>');
+    var l2=[p.settings?esc(p.settings):'', fmtTaken(p.date)].filter(Boolean);
+    if(l2.length) lines.push(l2.join(' · '));
+    var place=/^\s*-?[\d.]+\s*,\s*-?[\d.]+\s*$/.test(p.place||'')?'':p.place;
+    if(p.ll) lines.push('<a href="#mapa" data-lat="'+p.ll[0]+'" data-lon="'+p.ll[1]+'">⌖ '+esc(place||'ver en el mapa')+'</a>');
+    return lines.join('<br>');
+  }
   function show(){
     var p=current.photos[idx];
     stopVideo();
@@ -180,9 +279,15 @@
       lbImg.src=p.src; lbImg.alt=p.caption||'';
     }
     document.getElementById('lb-cap').textContent=p.caption||'';
+    document.getElementById('lb-info').innerHTML=infoHtml(p);
     document.getElementById('lb-count').textContent=(idx+1)+' / '+current.photos.length;
     var nx=current.photos[(idx+1)%current.photos.length]; if(nx&&nx.src) new Image().src=nx.src;
   }
+  var focusLL=null;
+  document.getElementById('lb-info').addEventListener('click',function(e){
+    var a=e.target.closest('a[data-lat]'); if(!a) return;
+    focusLL=[+a.dataset.lat,+a.dataset.lon];
+  });
   function openLb(i){idx=i;show();lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
   function closeLb(){stopVideo();lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow=''}
   function step(d){var n=current.photos.length;idx=(idx+d+n)%n;show()}
@@ -205,8 +310,15 @@
   function route(){
     closeLb();
     var slug=decodeURIComponent(location.hash.replace(/^#\/?/,''));
-    slug?album(slug):home();
-    fadeIn(app);
+    if(slug==='mapa'){
+      mapView();
+      if(focusLL){var ll=focusLL; focusLL=null; leafletReady&&leafletReady.then(function(){setTimeout(function(){mapObj&&mapObj.setView(ll,14)},50)})}
+    } else {
+      var a=slug&&ALBUMS.find(function(x){return x.slug===slug});
+      if(a) album(a); else home();
+      if(a&&pendingOpen!==null){var i=pendingOpen; pendingOpen=null; openLb(i)}
+    }
+    window.scrollTo(0,0);
   }
   window.addEventListener('hashchange',route);
   route();

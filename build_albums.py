@@ -5,6 +5,7 @@ Build the gallery from your original photos.
   originals/<album-folder>/*.jpg   <- put your full-size photos here (not uploaded)
   originals/<album-folder>/album.txt   (optional) title / place / date / cover / note
   originals/<album-folder>/captions.txt (optional) "IMG_0012.jpg: caption text"
+  originals/<album-folder>/locations.txt (optional) "DSC04386.JPG: Fujikawa, Shizuoka" (place name or "lat, lon")
   originals/<album-folder>/videos.txt   (optional) "C0005.MP4: https://vimeo.com/123456789"
                                         (Vimeo or YouTube links; captions.txt works for videos too)
 
@@ -12,7 +13,7 @@ Run:   python3 build_albums.py
 It makes web-sized copies in photos/<album-folder>/ and rewrites albums.js.
 Needs Pillow:  pip install pillow      (HEIC from iPhone: pip install pillow-heif)
 """
-import json, re, urllib.request, urllib.parse
+import json, re, time, urllib.request, urllib.parse
 from pathlib import Path
 from PIL import Image, ImageOps
 
@@ -29,6 +30,115 @@ QUALITY = 90         # JPEG quality (changing either rebuilds all photos)
 EXTS = {".jpg", ".jpeg", ".png", ".webp", ".heic", ".heif"}
 VIDEO_EXTS = {".mp4", ".mov", ".m4v", ".avi", ".mts"}
 CACHE_FILE = SRC / ".video-cache.json"
+GEO_CACHE_FILE = SRC / ".geo-cache.json"
+THUMB_SIDE = 900     # grid thumbnails
+
+CAMERA_NAMES = {
+    "ILCE-6400": "Sony α6400",
+    "DSC-RX100M7": "Sony RX100 VII",
+    "DC-TZ99": "Panasonic Lumix TZ99",
+}
+
+
+def _ssl_ctx():
+    try:
+        import ssl, certifi
+        return ssl.create_default_context(cafile=certifi.where())
+    except Exception:
+        return None
+
+
+def pretty_camera(make, model):
+    make, model = (make or "").strip(), (model or "").strip()
+    if not model:
+        return ""
+    if model in CAMERA_NAMES:
+        return CAMERA_NAMES[model]
+    m = make.split()[0].title() if make else ""
+    if m.lower() == "apple" or not m or model.lower().startswith(m.lower()):
+        return model
+    return f"{m} {model}"
+
+
+def _num(v):
+    try:
+        return float(v)
+    except Exception:
+        return None
+
+
+def exif_info(img):
+    """camera / lens / settings / date / gps from an opened PIL image"""
+    try:
+        ex = img.getexif()
+    except Exception:
+        return {}
+    ifd = ex.get_ifd(0x8769)
+    out = {}
+    cam = pretty_camera(ex.get(271), ex.get(272))
+    if cam:
+        out["camera"] = cam
+    lens = str(ifd.get(0xA434) or "").strip().strip("\x00")
+    if lens and not re.match(r"^[\d.]+(-[\d.]+)?\s?mm", lens) and "iPhone" not in cam:
+        out["lens"] = lens
+    bits = []
+    fl, fn, t, iso = _num(ifd.get(0x920A)), _num(ifd.get(0x829D)), _num(ifd.get(0x829A)), ifd.get(0x8827)
+    if fl:
+        bits.append(f"{fl:g}mm")
+    if fn:
+        bits.append(f"f/{fn:g}")
+    if t:
+        bits.append(f"1/{round(1 / t)}s" if t < 1 else f"{t:g}s")
+    if isinstance(iso, (tuple, list)):
+        iso = iso[0] if iso else None
+    if iso:
+        bits.append(f"ISO {iso}")
+    if bits:
+        out["settings"] = " · ".join(bits)
+    dt = ifd.get(0x9003) or ex.get(306)
+    if dt:
+        m = re.match(r"(\d{4}):(\d\d):(\d\d)[ T](\d\d):(\d\d)", str(dt))
+        if m:
+            out["date"] = f"{m[1]}-{m[2]}-{m[3]}T{m[4]}:{m[5]}"
+    g = ex.get_ifd(0x8825)
+    try:
+        if g.get(2) and g.get(4):
+            dms = lambda v: float(v[0]) + float(v[1]) / 60 + float(v[2]) / 3600
+            lat, lon = dms(g[2]), dms(g[4])
+            if g.get(1) == "S":
+                lat = -lat
+            if g.get(3) == "W":
+                lon = -lon
+            out["gps"] = [round(lat, 3), round(lon, 3)]  # ~100 m, approximate on purpose
+    except Exception:
+        pass
+    return out
+
+
+def geocode(q, cache):
+    """place name or 'lat, lon' -> [lat, lon] (approximate)"""
+    q = (q or "").strip()
+    if not q:
+        return None
+    m = re.match(r"^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$", q)
+    if m:
+        return [round(float(m[1]), 3), round(float(m[2]), 3)]
+    if q in cache:
+        return cache[q]
+    try:
+        time.sleep(1.1)  # be polite to OpenStreetMap's free geocoder
+        url = "https://nominatim.openstreetmap.org/search?format=json&limit=1&q=" + urllib.parse.quote(q)
+        req = urllib.request.Request(url, headers={"User-Agent": "echo2611-photo-site/1.0"})
+        with urllib.request.urlopen(req, timeout=15, context=_ssl_ctx()) as r:
+            res = json.load(r)
+        if res:
+            cache[q] = [round(float(res[0]["lat"]), 3), round(float(res[0]["lon"]), 3)]
+            print(f"  located '{q}'")
+            return cache[q]
+        print(f"  ! couldn't find '{q}' on the map — try a simpler name or 'lat, lon'")
+    except Exception as e:
+        print(f"  (couldn't look up '{q}': {e})")
+    return None
 
 
 def read_videos(path):
@@ -66,13 +176,7 @@ def video_thumb(url, provider, cache):
     try:
         api = ("https://vimeo.com/api/oembed.json?width=1280&url=" if provider == "vimeo"
                else "https://www.youtube.com/oembed?format=json&url=") + urllib.parse.quote(url, safe="")
-        ctx = None
-        try:
-            import ssl, certifi
-            ctx = ssl.create_default_context(cafile=certifi.where())
-        except Exception:
-            pass
-        with urllib.request.urlopen(api, timeout=10, context=ctx) as r:
+        with urllib.request.urlopen(api, timeout=10, context=_ssl_ctx()) as r:
             d = json.load(r)
         thumb = d.get("thumbnail_url", "")
         if provider == "vimeo" and thumb:
@@ -124,6 +228,15 @@ def main():
         cache = json.loads(CACHE_FILE.read_text())
     except Exception:
         cache = {}
+    try:
+        geo_cache = json.loads(GEO_CACHE_FILE.read_text())
+    except Exception:
+        geo_cache = {}
+    meta_file = OUT / ".meta.json"
+    try:
+        meta_cache = json.loads(meta_file.read_text())
+    except Exception:
+        meta_cache = {}
     albums = []
     for folder in sorted(p for p in SRC.iterdir() if p.is_dir()):
         files = sorted(f for f in folder.iterdir() if f.suffix.lower() in EXTS)
@@ -133,19 +246,43 @@ def main():
             continue
         info = read_kv(folder / "album.txt")
         caps = read_captions(folder / "captions.txt")
+        places = read_captions(folder / "locations.txt")  # same "file: text" format
+        album_place = info.get("location", "")
+        album_ll = geocode(album_place, geo_cache)
         slug = slugify(folder.name)
         outdir = OUT / slug
         outdir.mkdir(parents=True, exist_ok=True)
         photos = []  # (sort_key, item)
         for f in files:
             dest = outdir / (f.stem + ".jpg")
-            if rebuild or not dest.exists() or dest.stat().st_mtime < f.stat().st_mtime:
-                img = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
-                img.thumbnail((MAX_SIDE, MAX_SIDE))
-                img.save(dest, "JPEG", quality=QUALITY, optimize=True, progressive=True)
-                print("  made", dest.relative_to(ROOT))
-            photos.append((f.name.lower(), {"src": dest.relative_to(ROOT).as_posix(),
-                           "caption": caps.get(f.stem.lower(), "")}))
+            thumb = outdir / "thumbs" / (f.stem + ".jpg")
+            key = dest.relative_to(ROOT).as_posix()
+            fresh = rebuild or not dest.exists() or dest.stat().st_mtime < f.stat().st_mtime
+            if fresh or not thumb.exists() or key not in meta_cache:
+                src_img = Image.open(f)
+                meta_cache[key] = exif_info(src_img)
+                img = ImageOps.exif_transpose(src_img).convert("RGB")
+                if fresh or not dest.exists():
+                    big = img.copy()
+                    big.thumbnail((MAX_SIDE, MAX_SIDE))
+                    # saved without EXIF, so the web copies never carry GPS
+                    big.save(dest, "JPEG", quality=QUALITY, optimize=True, progressive=True)
+                    print("  made", key)
+                thumb.parent.mkdir(exist_ok=True)
+                img.thumbnail((THUMB_SIDE, THUMB_SIDE))
+                img.save(thumb, "JPEG", quality=82, optimize=True, progressive=True)
+            m = dict(meta_cache.get(key, {}))
+            item = {"src": key, "thumb": thumb.relative_to(ROOT).as_posix(),
+                    "caption": caps.get(f.stem.lower(), "")}
+            for k in ("camera", "lens", "settings", "date"):
+                if m.get(k):
+                    item[k] = m[k]
+            own = places.get(f.stem.lower(), "")
+            ll = geocode(own, geo_cache) if own else (m.get("gps") or album_ll)
+            if ll:
+                item["ll"] = ll
+                item["place"] = own or ("" if m.get("gps") and not album_place else album_place)
+            photos.append((f.name.lower(), item))
         linked = set()
         for i, (key, url) in enumerate(links):
             pv = parse_video(url)
@@ -159,35 +296,44 @@ def main():
             sort_key = match.name.lower() if match else "~" + str(i).zfill(4)
             if match:
                 linked.add(match.name)
-            photos.append((sort_key, {"video": embed, "provider": provider, "url": url,
-                                      "thumb": info_v["thumb"], "ratio": info_v["ratio"],
-                                      "caption": caps.get(stem, "") or ("" if match else key)}))
+            vitem = {"video": embed, "provider": provider, "url": url,
+                     "thumb": info_v["thumb"], "ratio": info_v["ratio"],
+                     "caption": caps.get(stem, "") or ("" if match or Path(key).suffix.lower() in VIDEO_EXTS else key)}
+            own = places.get(stem, "")
+            ll = geocode(own, geo_cache) if own else album_ll
+            if ll:
+                vitem["ll"], vitem["place"] = ll, own or album_place
+            photos.append((sort_key, vitem))
         for v in local_videos:
             if v.name not in linked:
                 print(f"  - {v.name} has no link yet (add it to videos.txt to show it)")
         photos = [it for _, it in sorted(photos, key=lambda t: t[0])]
         images = [p for p in photos if "src" in p]
-        cover = images[0]["src"] if images else photos[0].get("thumb", "")
+        cover = images[0]["thumb"] if images else photos[0].get("thumb", "")
+        dates = sorted(p["date"] for p in images if p.get("date"))
         if info.get("cover"):
             want = Path(info["cover"]).stem.lower()
-            cover = next((p["src"] for p in images if Path(p["src"]).stem.lower() == want), cover)
+            cover = next((p["thumb"] for p in images if Path(p["src"]).stem.lower() == want), cover)
         albums.append({
             "slug": slug,
             "title": info.get("title", folder.name),
             "place": info.get("place", ""),
-            "date": info.get("date", ""),
+            "date": info.get("date", "") or (dates[0][:7] if dates else ""),
             "note": info.get("note", ""),
+            "location": album_place,
             "cover": cover,
             "photos": photos,
         })
         nv = len(photos) - len(images)
         print(f"{folder.name}: {len(images)} photos" + (f", {nv} videos" if nv else ""))
-    try:
-        CACHE_FILE.write_text(json.dumps(cache, indent=1))
-    except Exception:
-        pass
+    for fname, data in ((CACHE_FILE, cache), (GEO_CACHE_FILE, geo_cache)):
+        try:
+            fname.write_text(json.dumps(data, indent=1, ensure_ascii=False))
+        except Exception:
+            pass
     OUT.mkdir(exist_ok=True)
     stamp_file.write_text(stamp)
+    meta_file.write_text(json.dumps(meta_cache, ensure_ascii=False))
     js = "// generated by build_albums.py — edit album.txt / captions.txt instead\n"
     js += "window.ALBUMS = " + json.dumps(albums, ensure_ascii=False, indent=2) + ";\n"
     (ROOT / "albums.js").write_text(js, encoding="utf-8")

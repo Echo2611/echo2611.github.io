@@ -4,9 +4,10 @@ window.ALBUMS = [
     "slug": "shizuoka-fujikawa",
     "title": "Shizuoka + Fujikawa",
     "place": "",
-    "date": "",
+    "date": "2026-10",
     "note": "",
-    "cover": "photos/shizuoka-fujikawa/DSC04386.jpg",
+    "location": "Fuji, Shizuoka",
+    "cover": "photos/shizuoka-fujikawa/thumbs/DSC04386.jpg",
     "photos": [
       {
         "video": "https://player.vimeo.com/video/1252379234?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=cc12c252c2",
@@ -14,7 +15,12 @@ window.ALBUMS = [
         "url": "https://vimeo.com/1252379234/cc12c252c2",
         "thumb": "https://i.vimeocdn.com/video/2233507836-9a6849941766dcc98d4b1ad98045e08ea91bc1c35e0d7572f18aa951ac78180a-d_1280?region=us",
         "ratio": 1.7778,
-        "caption": ""
+        "caption": "",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "video": "https://player.vimeo.com/video/1252381251?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=6c8f0bee93",
@@ -22,7 +28,12 @@ window.ALBUMS = [
         "url": "https://vimeo.com/1252381251/6c8f0bee93",
         "thumb": "https://i.vimeocdn.com/video/2233515661-52bddd651eed962518fb0a7d281659788224235d1c058446342b7d928a7fc8b5-d_1280?region=us",
         "ratio": 1.7778,
-        "caption": ""
+        "caption": "",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "video": "https://player.vimeo.com/video/1252380283?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=91aa48f3cb",
@@ -30,67 +41,219 @@ window.ALBUMS = [
         "url": "https://vimeo.com/1252380283/91aa48f3cb",
         "thumb": "https://i.vimeocdn.com/video/2233509263-9107a2ce30ffa9d8df669a6ed17a62187479df16e7c33b42ef0a00416c0f16aa-d_1280?region=us",
         "ratio": 1.7778,
-        "caption": ""
+        "caption": "",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04386.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04386.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "36mm · f/4 · 1/800s · ISO 125",
+        "date": "2026-11-29T10:04",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04493.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04493.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "32mm · f/4 · 1/800s · ISO 125",
+        "date": "2026-11-29T10:17",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04639.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04639.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "37mm · f/4 · 1/800s · ISO 160",
+        "date": "2026-11-29T10:42",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04706.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04706.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "57mm · f/4 · 1/800s · ISO 100",
+        "date": "2026-11-29T10:51",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04707.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04707.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "56mm · f/4 · 1/800s · ISO 100",
+        "date": "2026-11-29T10:51",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04711.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04711.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "55mm · f/4 · 1/800s · ISO 100",
+        "date": "2026-11-29T10:53",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04713.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04713.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/5 · 1/800s · ISO 100",
+        "date": "2026-11-29T10:54",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04723.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04723.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "41mm · f/4 · 1/800s · ISO 1000",
+        "date": "2026-11-29T14:18",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04732.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04732.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "36mm · f/4 · 1/800s · ISO 400",
+        "date": "2026-11-29T14:30",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04734.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04734.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "51mm · f/4 · 1/800s · ISO 500",
+        "date": "2026-11-29T14:31",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04735.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04735.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "29mm · f/4 · 1/800s · ISO 500",
+        "date": "2026-11-29T14:32",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/DSC04743.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/DSC04743.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "18mm · f/4 · 1/60s · ISO 1600",
+        "date": "2026-11-29T17:31",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0414.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/IMG_0414.jpg",
+        "caption": "",
+        "camera": "Canon PowerShot V1",
+        "settings": "25.6mm · f/4.5 · 1/1000s · ISO 640",
+        "date": "2026-10-17T10:25",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0437.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/IMG_0437.jpg",
+        "caption": "",
+        "camera": "Canon PowerShot V1",
+        "settings": "25.6mm · f/4.5 · 1/1000s · ISO 500",
+        "date": "2026-10-17T11:09",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0524.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/IMG_0524.jpg",
+        "caption": "",
+        "camera": "Canon PowerShot V1",
+        "settings": "21.263mm · f/5 · 1/1000s · ISO 640",
+        "date": "2026-10-17T11:55",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "video": "https://player.vimeo.com/video/1252380911?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=32d1e56a49",
@@ -98,23 +261,64 @@ window.ALBUMS = [
         "url": "https://vimeo.com/1252380911/32d1e56a49",
         "thumb": "https://i.vimeocdn.com/video/2233509455-fe55b98350dc82dc864702cfce0a780f834d7ac159fd7bf2767758b193274b37-d_1280?region=us",
         "ratio": 0.5624,
-        "caption": ""
+        "caption": "",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183513.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/P1183513.jpg",
+        "caption": "",
+        "camera": "Panasonic Lumix TZ99",
+        "settings": "13.2mm · f/4.6 · 1/200s · ISO 80",
+        "date": "2026-11-29T10:28",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183526.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/P1183526.jpg",
+        "caption": "",
+        "camera": "Panasonic Lumix TZ99",
+        "settings": "6.7mm · f/3.7 · 1/800s · ISO 80",
+        "date": "2026-11-29T10:51",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183527.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/P1183527.jpg",
+        "caption": "",
+        "camera": "Panasonic Lumix TZ99",
+        "settings": "6.7mm · f/4 · 1/800s · ISO 80",
+        "date": "2026-11-29T10:51",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       },
       {
         "src": "photos/shizuoka-fujikawa/P1183535.jpg",
-        "caption": ""
+        "thumb": "photos/shizuoka-fujikawa/thumbs/P1183535.jpg",
+        "caption": "",
+        "camera": "Panasonic Lumix TZ99",
+        "settings": "12.5mm · f/5 · 1/1000s · ISO 80",
+        "date": "2026-11-29T11:01",
+        "ll": [
+          35.363,
+          138.731
+        ],
+        "place": "Fuji, Shizuoka"
       }
     ]
   },
@@ -122,137 +326,449 @@ window.ALBUMS = [
     "slug": "tokyo",
     "title": "Tokyo",
     "place": "",
-    "date": "",
+    "date": "2019-01",
     "note": "",
-    "cover": "photos/tokyo/DSC00030.jpg",
+    "location": "Tokyo",
+    "cover": "photos/tokyo/thumbs/DSC00030.jpg",
     "photos": [
       {
         "src": "photos/tokyo/DSC00030.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC00030.jpg",
+        "caption": "",
+        "camera": "Sony RX100 VII",
+        "settings": "38.86mm · f/4 · 1/250s · ISO 100",
+        "date": "2019-01-01T00:45",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC00074.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC00074.jpg",
+        "caption": "",
+        "camera": "Sony RX100 VII",
+        "settings": "16.21mm · f/8 · 1/640s · ISO 250",
+        "date": "2019-01-01T01:03",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC00088.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC00088.jpg",
+        "caption": "",
+        "camera": "Sony RX100 VII",
+        "settings": "10.83mm · f/8 · 1/640s · ISO 640",
+        "date": "2019-01-01T01:06",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC00105.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC00105.jpg",
+        "caption": "",
+        "camera": "Sony RX100 VII",
+        "settings": "15.59mm · f/8 · 1/500s · ISO 200",
+        "date": "2019-01-01T01:12",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC00221.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC00221.jpg",
+        "caption": "",
+        "camera": "Sony RX100 VII",
+        "settings": "21.12mm · f/4 · 1/8s · ISO 3200",
+        "date": "2019-01-01T06:09",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC03753.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC03753.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "Viltrox 23mm F1.4 E",
+        "settings": "23mm · f/9 · 1/125s · ISO 100",
+        "date": "2026-11-16T12:21",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC03759.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC03759.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "Viltrox 23mm F1.4 E",
+        "settings": "23mm · f/9 · 1/125s · ISO 100",
+        "date": "2026-11-16T12:27",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC03763.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC03763.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "Viltrox 23mm F1.4 E",
+        "settings": "23mm · f/6.3 · 1/200s · ISO 100",
+        "date": "2026-11-16T12:30",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC03861.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC03861.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "56mm · f/4 · 1/100s · ISO 6400",
+        "date": "2026-11-19T16:50",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC03864.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC03864.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/4 · 1/125s · ISO 6400",
+        "date": "2026-11-19T16:51",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC03879.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC03879.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/4 · 1/80s · ISO 6400",
+        "date": "2026-11-19T17:01",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04018.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04018.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "18mm · f/4 · 1/320s · ISO 800",
+        "date": "2026-11-23T14:15",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04115.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04115.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "26mm · f/4 · 1/100s · ISO 100",
+        "date": "2026-11-23T16:19",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04116.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04116.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/5 · 1/100s · ISO 100",
+        "date": "2026-11-23T16:19",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04118.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04118.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/6.3 · 1/100s · ISO 100",
+        "date": "2026-11-23T16:20",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04124.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04124.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "93mm · f/4 · 1/100s · ISO 250",
+        "date": "2026-11-23T16:21",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04156.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04156.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "39mm · f/4 · 1/100s · ISO 320",
+        "date": "2026-11-23T16:26",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04157.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04157.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "52mm · f/4 · 1/100s · ISO 160",
+        "date": "2026-11-23T16:27",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04306.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04306.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/11 · 1/100s · ISO 100",
+        "date": "2026-11-25T11:11",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04307.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04307.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "63mm · f/11 · 1/100s · ISO 100",
+        "date": "2026-11-25T11:12",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04310.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04310.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "51mm · f/11 · 1/100s · ISO 100",
+        "date": "2026-11-25T11:14",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04317.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04317.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/4.5 · 1/250s · ISO 100",
+        "date": "2026-11-25T11:23",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04326.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04326.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/4.5 · 1/500s · ISO 100",
+        "date": "2026-11-25T11:26",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04328.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04328.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/4.5 · 1/250s · ISO 100",
+        "date": "2026-11-25T11:26",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04347.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04347.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "42mm · f/5 · 1/320s · ISO 100",
+        "date": "2026-11-25T11:41",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04353.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04353.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "71mm · f/4 · 1/1600s · ISO 400",
+        "date": "2026-11-25T11:43",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04362.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04362.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "73mm · f/4 · 1/1600s · ISO 250",
+        "date": "2026-11-25T11:48",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/DSC04363.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/DSC04363.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "73mm · f/4 · 1/1600s · ISO 250",
+        "date": "2026-11-25T11:48",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/IMG_2687.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/IMG_2687.jpg",
+        "caption": "",
+        "camera": "iPhone 17",
+        "settings": "5.96mm · f/1.6 · 1/50s · ISO 80",
+        "date": "2026-10-24T16:27",
+        "ll": [
+          35.682,
+          139.768
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/P1183399.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/P1183399.jpg",
+        "caption": "",
+        "camera": "Panasonic Lumix TZ99",
+        "settings": "9.6mm · f/7.1 · 1/200s · ISO 80",
+        "date": "2026-11-27T11:35",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/P1183409.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/P1183409.jpg",
+        "caption": "",
+        "camera": "Panasonic Lumix TZ99",
+        "settings": "12.5mm · f/6.3 · 1/320s · ISO 80",
+        "date": "2026-11-27T11:42",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       },
       {
         "src": "photos/tokyo/P1183412.jpg",
-        "caption": ""
+        "thumb": "photos/tokyo/thumbs/P1183412.jpg",
+        "caption": "",
+        "camera": "Panasonic Lumix TZ99",
+        "settings": "13.2mm · f/6.3 · 1/320s · ISO 80",
+        "date": "2026-11-27T11:46",
+        "ll": [
+          35.677,
+          139.764
+        ],
+        "place": "Tokyo"
       }
     ]
   }

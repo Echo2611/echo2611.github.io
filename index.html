@@ -5,16 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fotos en 日本</title>
 <meta name="description" content="Foticos de aca en Japón con mis camaras mega pro">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-  :root{
+  :root,[data-theme="noche"]{
     --bg:#0c0c0d; --bg2:#151517; --line:#26262a;
-    --text:#ecebe8; --muted:#8d8b87; --accent:#e8b86a;
+    --text:#ecebe8; --muted:#8d8b87; --accent:#e8b86a; --on-accent:#111;
+    --band-a:#e8b86a; --band-b:#26262a; --tiles:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9) saturate(.6);
     --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
     --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Hiragino Sans","Noto Sans JP",sans-serif;
   }
+  /* Tōkaidō N700S: white body, deep blue stripes */
+  [data-theme="n700"]{--bg:#f6f7f8;--bg2:#e7eaef;--line:#d6dbe3;--text:#0e1f44;--muted:#5d6b85;--accent:#1d4fa3;--on-accent:#fff;--band-a:#1d4fa3;--band-b:#1d4fa3;--tiles:none}
+  /* E5 Hayabusa: tokiwa green, hiun white, tsutsuji pink */
+  [data-theme="e5"]{--bg:#0b231d;--bg2:#12342b;--line:#1f4a3f;--text:#f2f5f3;--muted:#9fb8ae;--accent:#f0609e;--on-accent:#fff;--band-a:#00a381;--band-b:#f0609e;--tiles:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.5) sepia(.25) hue-rotate(90deg)}
+  /* E7/W7 Kagayaki: ivory body, sky blue roof, copper stripe */
+  [data-theme="e7"]{--bg:#f4f1e8;--bg2:#e7e2d5;--line:#d8d1c0;--text:#12285a;--muted:#6b6a62;--accent:#b8742f;--on-accent:#fff;--band-a:#1f5fbf;--band-b:#b8742f;--tiles:sepia(.25) saturate(.8)}
+  /* E6 Komachi: akane red, white, silver */
+  [data-theme="e6"]{--bg:#111214;--bg2:#1c1d20;--line:#2d2e32;--text:#f1efee;--muted:#9b989a;--accent:#e0283f;--on-accent:#fff;--band-a:#c8102e;--band-b:#c9cbd0;--tiles:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.4)}
+  /* 923 Doctor Yellow: yellow body, blue stripe */
+  [data-theme="dy"]{--bg:#f3c300;--bg2:#e2b500;--line:#cfa400;--text:#13285a;--muted:#4f4728;--accent:#1d3f91;--on-accent:#fff;--band-a:#1d3f91;--band-b:#1d3f91;--tiles:sepia(.5) saturate(1.4)}
+  /* 0 系: ivory and blue, the original */
+  [data-theme="zero"]{--bg:#f1ecdc;--bg2:#e4dcc6;--line:#d3cab0;--text:#1b2f6b;--muted:#6e6650;--accent:#1b3f8b;--on-accent:#fff;--band-a:#1b3f8b;--band-b:#1b3f8b;--tiles:sepia(.35) saturate(.7)}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;min-height:100vh;-webkit-font-smoothing:antialiased}
+  body{transition:background .35s,color .35s;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;min-height:100vh;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
 
@@ -27,6 +41,15 @@
   nav a:hover{color:var(--text)}
   nav a.on{color:var(--text);border-color:var(--accent)}
 
+  .livery{height:14px;background:linear-gradient(180deg,var(--band-a) 0 50%,transparent 50% 71%,var(--band-b) 71% 100%);transition:background .35s}
+  nav{align-items:center}
+  .themes{margin-left:auto;display:flex;gap:7px;align-items:center;padding:6px 0}
+  .themes button{width:22px;height:22px;border-radius:50%;cursor:pointer;border:1px solid var(--line);padding:0;
+    background:linear-gradient(180deg,var(--t) 0 52%,var(--s) 52% 68%,var(--b) 68%);transition:transform .15s,box-shadow .15s}
+  .themes button:hover{transform:scale(1.15)}
+  .themes button.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--accent)}
+  .themes .label{font-family:var(--mono);font-size:11px;color:var(--muted);margin-right:4px;white-space:nowrap}
+  @media (max-width:560px){.themes .label{display:none}}
   .meta{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
 
   .albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(14px,2vw,28px);padding-bottom:80px}
@@ -56,11 +79,12 @@
   .photo:hover .play span{transform:scale(1.08);background:rgba(0,0,0,.75)}
 
   /* map */
+  .dark-tiles{filter:var(--tiles)}
   #map{height:min(72vh,720px);border-radius:6px;overflow:hidden;background:var(--bg2);margin-bottom:16px}
   .map-note{color:var(--muted);font-family:var(--mono);font-size:12px;padding-bottom:80px}
   .pin{width:46px;height:46px;border-radius:50%;border:2px solid var(--accent);background:var(--bg2) center/cover;box-shadow:0 2px 10px rgba(0,0,0,.6);position:relative}
-  .pin b{position:absolute;right:-6px;top:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--accent);color:#111;font:600 11px/20px var(--sans);text-align:center}
-  .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#1a1a1c!important;color:var(--text)!important;border-radius:6px!important}
+  .pin b{position:absolute;right:-6px;top:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--accent);color:var(--on-accent);font:600 11px/20px var(--sans);text-align:center}
+  .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--bg)!important;color:var(--text)!important;border-radius:6px!important}
   .leaflet-popup-content{margin:12px!important;width:auto!important}
   .pop h3{font-size:14px;font-weight:600;margin-bottom:2px}
   .pop .meta{margin-bottom:8px}
@@ -68,14 +92,15 @@
   .pop .grid a{display:block;width:56px;height:56px;border-radius:3px;background:var(--bg2) center/cover;position:relative}
   .pop .grid a.v::after{content:'▶';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;text-shadow:0 1px 4px #000}
   .leaflet-container a.leaflet-popup-close-button{color:var(--muted)!important}
-  .leaflet-control-attribution{background:rgba(12,12,13,.7)!important;color:var(--muted)!important}
+  .leaflet-control-attribution{background:var(--bg2)!important;color:var(--muted)!important}
   .leaflet-control-attribution a{color:var(--muted)!important}
 
   /* lightbox */
-  .lb{position:fixed;inset:0;background:#060607;display:none;z-index:1000;user-select:none}
+  .lb{--text:#ecebe8;--muted:#8d8b87;color:var(--text);position:fixed;inset:0;background:#060607;display:none;z-index:1000;user-select:none}
   .lb.open{display:flex;flex-direction:column}
-  .lb-stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:56px clamp(8px,6vw,80px) 8px}
-  .lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:2px}
+  .lb-stage{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:0;overflow:hidden;padding:56px clamp(8px,6vw,80px) 8px}
+  .lb-stage img{max-width:100%;max-height:100%;max-height:calc(100vh - 190px);max-height:calc(100dvh - 190px);object-fit:contain;border-radius:2px}
+  .lb-bar{flex:none}
   .lb-bar{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:14px clamp(16px,4vw,40px) 22px}
   .lb-cap{font-size:14px}
   .lb-info{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:4px;line-height:1.7}
@@ -99,12 +124,14 @@
 </style>
 </head>
 <body>
+<div class="livery" aria-hidden="true"></div>
 <div class="wrap">
   <header>
     <div class="name"><a href="#">Fotos en 日本</a></div>
     <div class="tag">Foticos de aca en Japón con mis camaras mega pro</div>
   </header>
-  <nav><a href="#" id="nav-albums">álbumes</a><a href="#mapa" id="nav-map">mapa</a></nav>
+  <nav><a href="#" id="nav-albums">álbumes</a><a href="#mapa" id="nav-map">mapa</a>
+    <div class="themes" id="themes"><span class="label" id="theme-name"></span></div></nav>
   <main id="app"></main>
   <footer class="meta" id="foot"></footer>
 </div>
@@ -191,6 +218,36 @@
     fadeIn(app);
   }
 
+  /* ---------- themes ---------- */
+  var THEMES=[
+    {id:'noche',name:'Noche',t:'#0c0c0d',s:'#e8b86a',b:'#0c0c0d'},
+    {id:'n700', name:'N700S Tōkaidō',t:'#f6f7f8',s:'#1d4fa3',b:'#f6f7f8'},
+    {id:'e5',   name:'E5 Hayabusa',t:'#00a381',s:'#f0609e',b:'#f2f5f3'},
+    {id:'e7',   name:'E7 Kagayaki',t:'#1f5fbf',s:'#b8742f',b:'#f4f1e8'},
+    {id:'e6',   name:'E6 Komachi',t:'#c8102e',s:'#c9cbd0',b:'#f1efee'},
+    {id:'dy',   name:'Doctor Yellow',t:'#f3c300',s:'#1d3f91',b:'#f3c300'},
+    {id:'zero', name:'Serie 0',t:'#f1ecdc',s:'#1b3f8b',b:'#f1ecdc'}
+  ];
+  var themesEl=document.getElementById('themes'), themeName=document.getElementById('theme-name');
+  var curTheme=document.documentElement.dataset.theme||'noche';
+  THEMES.forEach(function(th){
+    var b=document.createElement('button');
+    b.type='button'; b.title=th.name; b.setAttribute('aria-label','Tema '+th.name); b.dataset.id=th.id;
+    b.style.setProperty('--t',th.t); b.style.setProperty('--s',th.s); b.style.setProperty('--b',th.b);
+    b.addEventListener('mouseenter',function(){themeName.textContent=th.name});
+    b.addEventListener('mouseleave',function(){themeName.textContent=nameOf(curTheme)});
+    b.addEventListener('click',function(){setTheme(th.id)});
+    themesEl.appendChild(b);
+  });
+  function nameOf(id){var t=THEMES.find(function(x){return x.id===id});return t?t.name:''}
+  function setTheme(id){
+    curTheme=id; document.documentElement.dataset.theme=id;
+    try{localStorage.setItem('theme',id)}catch(e){}
+    themeName.textContent=nameOf(id);
+    themesEl.querySelectorAll('button').forEach(function(b){b.className=b.dataset.id===id?'on':''});
+  }
+  setTheme(curTheme);
+
   /* ---------- map ---------- */
   var leafletReady=null, mapObj=null;
   function loadLeaflet(){
@@ -220,9 +277,9 @@
       if(mapObj){mapObj.remove();mapObj=null}
       var el=document.getElementById('map'); if(!el) return;
       mapObj=L.map(el,{scrollWheelZoom:true,worldCopyJump:true});
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
-        maxZoom:19,subdomains:'abcd',
-        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+        maxZoom:19,className:'dark-tiles',
+        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
       }).addTo(mapObj);
       var bounds=[];
       Object.keys(groups).forEach(function(k){

@@ -1,4 +1,4 @@
-# Elena — photos
+# photos
 
 A tiny dark photo gallery. Albums by trip/place, click a photo to view it big
 (arrow keys or swipe to flip through).

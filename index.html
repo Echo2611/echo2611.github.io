@@ -10,29 +10,43 @@
   :root,[data-theme="noche"]{
     --bg:#0c0c0d; --bg2:#151517; --line:#26262a;
     --text:#ecebe8; --muted:#8d8b87; --accent:#e8b86a; --on-accent:#111;
-    --band-a:#e8b86a; --band-b:#26262a; --tiles:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9) saturate(.6);
+    --band-a:#e8b86a; --band-b:#26262a;
+    --tr-top:#1c1c20; --tr-body:#1c1c20; --tr-stripe:#e8b86a; --tr-win:#ffd98a; --tr-skirt:#2a2a2e; --tiles:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9) saturate(.6);
     --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
     --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,"Hiragino Sans","Noto Sans JP",sans-serif;
   }
   /* Tōkaidō N700S: white body, deep blue stripes */
-  [data-theme="n700"]{--bg:#f6f7f8;--bg2:#e7eaef;--line:#d6dbe3;--text:#0e1f44;--muted:#5d6b85;--accent:#1d4fa3;--on-accent:#fff;--band-a:#1d4fa3;--band-b:#1d4fa3;--tiles:none}
+  [data-theme="n700"]{--tr-top:#f4f5f6;--tr-body:#f4f5f6;--tr-stripe:#1d4fa3;--tr-win:#1b2433;--tr-skirt:#c9ced6;--bg:#f6f7f8;--bg2:#e7eaef;--line:#d6dbe3;--text:#0e1f44;--muted:#5d6b85;--accent:#1d4fa3;--on-accent:#fff;--band-a:#1d4fa3;--band-b:#1d4fa3;--tiles:none}
   /* E5 Hayabusa: tokiwa green, hiun white, tsutsuji pink */
-  [data-theme="e5"]{--bg:#0b231d;--bg2:#12342b;--line:#1f4a3f;--text:#f2f5f3;--muted:#9fb8ae;--accent:#f0609e;--on-accent:#fff;--band-a:#00a381;--band-b:#f0609e;--tiles:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.5) sepia(.25) hue-rotate(90deg)}
+  [data-theme="e5"]{--tr-top:#00a381;--tr-body:#f2f5f3;--tr-stripe:#f0609e;--tr-win:#132a24;--tr-skirt:#d5dbd8;--bg:#0b231d;--bg2:#12342b;--line:#1f4a3f;--text:#f2f5f3;--muted:#9fb8ae;--accent:#f0609e;--on-accent:#fff;--band-a:#00a381;--band-b:#f0609e;--tiles:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.5) sepia(.25) hue-rotate(90deg)}
   /* E7/W7 Kagayaki: ivory body, sky blue roof, copper stripe */
-  [data-theme="e7"]{--bg:#f4f1e8;--bg2:#e7e2d5;--line:#d8d1c0;--text:#12285a;--muted:#6b6a62;--accent:#b8742f;--on-accent:#fff;--band-a:#1f5fbf;--band-b:#b8742f;--tiles:sepia(.25) saturate(.8)}
+  [data-theme="e7"]{--tr-top:#1f5fbf;--tr-body:#f4f1e8;--tr-stripe:#b8742f;--tr-win:#132038;--tr-skirt:#1f5fbf;--bg:#f4f1e8;--bg2:#e7e2d5;--line:#d8d1c0;--text:#12285a;--muted:#6b6a62;--accent:#b8742f;--on-accent:#fff;--band-a:#1f5fbf;--band-b:#b8742f;--tiles:sepia(.25) saturate(.8)}
   /* E6 Komachi: akane red, white, silver */
-  [data-theme="e6"]{--bg:#111214;--bg2:#1c1d20;--line:#2d2e32;--text:#f1efee;--muted:#9b989a;--accent:#e0283f;--on-accent:#fff;--band-a:#c8102e;--band-b:#c9cbd0;--tiles:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.4)}
+  [data-theme="e6"]{--tr-top:#c8102e;--tr-body:#f1efee;--tr-stripe:#c9cbd0;--tr-win:#1a1a1d;--tr-skirt:#c9cbd0;--bg:#111214;--bg2:#1c1d20;--line:#2d2e32;--text:#f1efee;--muted:#9b989a;--accent:#e0283f;--on-accent:#fff;--band-a:#c8102e;--band-b:#c9cbd0;--tiles:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.4)}
   /* 923 Doctor Yellow: yellow body, blue stripe */
-  [data-theme="dy"]{--bg:#f3c300;--bg2:#e2b500;--line:#cfa400;--text:#13285a;--muted:#4f4728;--accent:#1d3f91;--on-accent:#fff;--band-a:#1d3f91;--band-b:#1d3f91;--tiles:sepia(.5) saturate(1.4)}
+  [data-theme="dy"]{--tr-top:#f3c300;--tr-body:#f3c300;--tr-stripe:#1d3f91;--tr-win:#152248;--tr-skirt:#1d3f91;--bg:#f3c300;--bg2:#e2b500;--line:#cfa400;--text:#13285a;--muted:#4f4728;--accent:#1d3f91;--on-accent:#fff;--band-a:#1d3f91;--band-b:#1d3f91;--tiles:sepia(.5) saturate(1.4)}
   /* 0 系: ivory and blue, the original */
-  [data-theme="zero"]{--bg:#f1ecdc;--bg2:#e4dcc6;--line:#d3cab0;--text:#1b2f6b;--muted:#6e6650;--accent:#1b3f8b;--on-accent:#fff;--band-a:#1b3f8b;--band-b:#1b3f8b;--tiles:sepia(.35) saturate(.7)}
+  [data-theme="zero"]{--tr-top:#f1ecdc;--tr-body:#f1ecdc;--tr-stripe:#1b3f8b;--tr-win:#1b3f8b;--tr-skirt:#1b3f8b;--bg:#f1ecdc;--bg2:#e4dcc6;--line:#d3cab0;--text:#1b2f6b;--muted:#6e6650;--accent:#1b3f8b;--on-accent:#fff;--band-a:#1b3f8b;--band-b:#1b3f8b;--tiles:sepia(.35) saturate(.7)}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{transition:background .35s,color .35s;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;min-height:100vh;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
 
-  header{padding:clamp(40px,8vw,96px) 0 clamp(20px,3vw,32px)}
+  header{padding:clamp(10px,5vw,56px) 0 clamp(20px,3vw,32px)}
+  /* favorites slideshow */
+  .hero{position:relative;aspect-ratio:21/9;border-radius:6px;overflow:hidden;background:var(--bg2);margin-bottom:clamp(20px,3vw,36px);cursor:zoom-in}
+  @media (max-width:700px){.hero{aspect-ratio:4/3}}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+  .hero img.on{opacity:1}
+  .hero .hcap{position:absolute;left:0;right:0;bottom:0;padding:48px clamp(14px,2.5vw,28px) 16px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+  .hero .hcap b{font-weight:550;font-size:16px}
+  .hero .hcap span{font-family:var(--mono);font-size:12px;opacity:.8}
+  .hero .dots{display:flex;gap:6px;flex:none}
+  .hero .dots i{width:6px;height:6px;border-radius:50%;background:#fff;opacity:.35;transition:opacity .3s}
+  .hero .dots i.on{opacity:1}
+  .photo{position:relative}
+  .fav-star{position:absolute;top:8px;right:8px;font-size:14px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7);pointer-events:none}
   .name{font-size:clamp(28px,5vw,52px);font-weight:600;letter-spacing:-.02em}
   .name a:hover{color:var(--accent)}
   .tag{color:var(--muted);font-family:var(--mono);font-size:13px;margin-top:6px}
@@ -41,6 +55,16 @@
   nav a:hover{color:var(--text)}
   nav a.on{color:var(--text);border-color:var(--accent)}
 
+  .topbar{position:relative;height:46px;overflow:hidden}
+  .topbar .livery{position:absolute;left:0;right:0;bottom:0}
+  .train{position:absolute;bottom:13px;left:0;height:33px;display:flex;align-items:flex-end;transform:translateX(100vw);will-change:transform;pointer-events:none}
+  .train svg{display:block;width:330px;height:33px;overflow:visible;transform:scaleX(-1)}
+  .car{position:relative;overflow:hidden;flex:none;margin-right:-1px}
+  .car img{position:absolute;max-width:none}
+  .car.tail{transform:scaleX(-1)}
+  .train .gust{stroke:var(--muted);stroke-width:1.2;stroke-linecap:round;opacity:.5}
+  @keyframes zoom{0%{transform:translateX(calc(100vw + 60px))}34%{transform:translateX(calc(-1 * var(--tw,420px) - 80px))}100%{transform:translateX(calc(-1 * var(--tw,420px) - 80px))}}
+  @media (prefers-reduced-motion:no-preference){.train.go{animation:zoom 13s cubic-bezier(.55,.05,.45,.95) infinite}}
   .livery{height:14px;background:linear-gradient(180deg,var(--band-a) 0 50%,transparent 50% 71%,var(--band-b) 71% 100%);transition:background .35s}
   nav{align-items:center}
   .themes{margin-left:auto;display:flex;gap:7px;align-items:center;padding:6px 0}
@@ -124,7 +148,7 @@
 </style>
 </head>
 <body>
-<div class="livery" aria-hidden="true"></div>
+<div class="topbar" aria-hidden="true"><div class="train" id="train"></div><div class="livery"></div></div>
 <div class="wrap">
   <header>
     <div class="name"><a href="#">Fotos en 日本</a></div>
@@ -133,7 +157,7 @@
   <nav><a href="#" id="nav-albums">álbumes</a><a href="#mapa" id="nav-map">mapa</a>
     <div class="themes" id="themes"><span class="label" id="theme-name"></span></div></nav>
   <main id="app"></main>
-  <footer class="meta" id="foot"></footer>
+  <footer class="meta"><span id="foot"></span><span class="credit"> · trenes: <a href="https://www.irasutoya.com/" target="_blank" rel="noopener">いらすとや</a></span></footer>
 </div>
 
 <div class="lb" id="lb" aria-hidden="true">
@@ -185,7 +209,9 @@
     document.title='Fotos en 日本';
     setNav('albums');
     if(!ALBUMS.length){app.innerHTML='<p class="empty">todavía no hay álbumes</p>';return}
-    app.innerHTML='<section class="albums">'+ALBUMS.map(function(a){
+    var favs=[];
+    ALBUMS.forEach(function(a){a.photos.forEach(function(p,i){if(p.fav&&p.src) favs.push({a:a,p:p,i:i})})});
+    app.innerHTML=(favs.length?'<div class="hero" id="hero"></div>':'')+'<section class="albums">'+ALBUMS.map(function(a){
       var cover=a.cover||(a.photos[0]&&(a.photos[0].thumb||a.photos[0].src))||'';
       var place=a.place||(/^\s*-?[\d.]+\s*,/.test(a.location||'')?'':a.location);
       return '<a class="album" href="#'+esc(a.slug)+'">'+
@@ -194,10 +220,39 @@
         '<div class="meta">'+(place?'<span>'+esc(place)+'</span>':'')+
         (a.date?'<span>'+fmtDate(a.date)+'</span>':'')+'<span>'+counts(a)+'</span></div></a>';
     }).join('')+'</section>';
+    if(favs.length) startHero(favs);
+  }
+
+  var heroTimer=null;
+  function startHero(favs){
+    clearInterval(heroTimer);
+    for(var k=favs.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=favs[k];favs[k]=favs[j];favs[j]=t}
+    var el=document.getElementById('hero'), n=0, paused=false;
+    el.innerHTML='<img alt=""><img alt=""><div class="hcap"><div><b></b><br><span></span></div><div class="dots">'+
+      (favs.length>1?favs.map(function(){return '<i></i>'}).join(''):'')+'</div></div>';
+    var imgs=el.querySelectorAll('img'), front=0;
+    function showFav(k){
+      var f=favs[k], img=imgs[1-front];
+      img.onload=function(){imgs[front].classList.remove('on');img.classList.add('on');front=1-front};
+      img.src=f.p.src; img.alt=f.p.caption||f.a.title;
+      el.querySelector('.hcap b').textContent=f.p.caption||f.a.title;
+      el.querySelector('.hcap span').textContent=[f.p.caption?f.a.title:'',f.p.camera].filter(Boolean).join(' · ');
+      el.querySelectorAll('.dots i').forEach(function(d,j){d.className=j===k?'on':''});
+      var nx=favs[(k+1)%favs.length]; if(nx) new Image().src=nx.p.src;
+    }
+    showFav(0);
+    el.addEventListener('mouseenter',function(){paused=true});
+    el.addEventListener('mouseleave',function(){paused=false});
+    el.addEventListener('click',function(){var f=favs[n]; pendingOpen=f.i; location.hash=f.a.slug});
+    if(favs.length>1) heroTimer=setInterval(function(){
+      if(paused||!document.getElementById('hero')) return;
+      n=(n+1)%favs.length; showFav(n);
+    },6000);
   }
 
   var current=null, idx=0;
   function album(a){
+    clearInterval(heroTimer);
     current=a;
     document.title=a.title+' — Fotos en 日本';
     setNav('albums');
@@ -212,7 +267,7 @@
               : '<div class="ph" style="aspect-ratio:'+(+p.ratio||1.7778)+'"></div>')+
             '<div class="play"><span></span></div></div>'
           : '<img loading="lazy" src="'+esc(p.thumb||p.src)+'" alt="'+esc(p.caption||a.title)+'">';
-        return '<figure class="photo" data-i="'+i+'">'+media+
+        return '<figure class="photo" data-i="'+i+'">'+media+(p.fav?'<span class="fav-star">★</span>':'')+
           (p.caption?'<figcaption class="cap">'+esc(p.caption)+'</figcaption>':'')+'</figure>';
       }).join('')+'</section>';
     fadeIn(app);
@@ -240,7 +295,73 @@
     themesEl.appendChild(b);
   });
   function nameOf(id){var t=THEMES.find(function(x){return x.id===id});return t?t.name:''}
+  var NOSE={long:'zero',e5:'long',e6:'long',zero:'round',n700:'aero',dy:'aero',e7:'aero',noche:'aero'};
+  function trainSVG(shape){
+    var front = shape==='long'  ? 'H180 C236,5 286,15 330,26'
+              : shape==='round' ? 'H250 C283,5 312,12 318,21 Q322,28 312,29'
+              :                   'H208 C248,5 286,13 318,24 Q328,28 318,29';
+    var noseStart = shape==='long'?180:shape==='round'?250:208;
+    var body='M26,5 '+front+' L18,29 Q4,29 3,21 Q4,7 26,5 Z';
+    var wins='', x=34; while(x<noseStart-14){ if(x%110<100) wins+='<rect x="'+x+'" y="11" width="7" height="5" rx="1.2"/>'; x+=11 }
+    var cock = shape==='round' ? '<path d="M262,8 C276,8 290,12 297,17 L272,17 Z" fill="var(--tr-win)"/>'
+             : shape==='long'  ? '<path d="M200,8 C224,8 244,11 256,15 L214,15 Z" fill="var(--tr-win)"/>'
+             :                   '<path d="M222,8 C246,8 264,12 276,17 L232,17 Z" fill="var(--tr-win)"/>';
+    return '<svg viewBox="0 0 330 33" preserveAspectRatio="xMinYMax meet">'+
+      '<defs><clipPath id="tb"><path d="'+body+'"/></clipPath></defs>'+
+      '<line class="gust" x1="-70" y1="11" x2="-22" y2="11"/><line class="gust" x1="-95" y1="19" x2="-30" y2="19"/><line class="gust" x1="-60" y1="26" x2="-14" y2="26"/>'+
+      '<g clip-path="url(#tb)">'+
+        '<rect x="0" y="0" width="340" height="33" fill="var(--tr-body)"/>'+
+        '<rect x="0" y="0" width="340" height="9.5" fill="var(--tr-top)"/>'+
+        '<rect x="0" y="18.5" width="340" height="3" fill="var(--tr-stripe)"/>'+
+        '<rect x="0" y="23" width="340" height="1.2" fill="var(--tr-stripe)"/>'+
+        '<rect x="0" y="26.5" width="340" height="3" fill="var(--tr-skirt)"/>'+
+        '<g fill="var(--tr-win)">'+wins+'</g>'+cock+
+        '<line x1="112" y1="4" x2="112" y2="30" stroke="rgba(0,0,0,.25)" stroke-width=".8"/>'+
+      '</g>'+
+      '<path d="'+body+'" fill="none" stroke="rgba(0,0,0,.28)" stroke-width=".8"/>'+
+      '<g fill="#222"><rect x="30" y="29" width="22" height="3" rx="1"/><rect x="84" y="29" width="22" height="3" rx="1"/><rect x="134" y="29" width="22" height="3" rx="1"/><rect x="'+(noseStart-30)+'" y="29" width="22" height="3" rx="1"/></g>'+
+    '</svg>';
+  }
+  var IRA='https://blogger.googleusercontent.com/img/b/R29vZ2xl/';
+  // [url, natural w, natural h, bbox x0,y0,x1,y1] for front car and middle car (all drawn facing left)
+  var CARS={
+    e5:[['AVvXsEh4w8t4k8PV-bvWSGDVsf1nHBZKuW2uY7w2TmIUMV1Pv58ZJqYDTdGKUtEeUG_7vLrrk4ZjHRUkL8vxIIwYlvqysPQllxOcLyPDvFIPEmL-39kKOZsZUuXCt4kGa5_tls2aHcMfh0i13nrk/s450/shinkansen_e5_hayabusa.png',450,137,11,11,442,130],
+        ['AVvXsEg_e1OoczFlnjzJLaEWjnXyNgMtvLPvTJJ9akymF1RNMyDgS0aim204nExrPY7quRx6RuLP0SbbnI53yf9mWTXaGQNzgkWf5SgqyIFiKQw1LGD5sLh-TcxCdP3tlCJivsm1pc32VrJegxVQ/s450/shinkansen_e5_hayabusa_chukan.png',450,163,12,13,437,154]],
+    e6:[['AVvXsEiWEdPzW6gg0vLq7MrToSxKg4vrb79U1dvaepdFloY8H-2B0BhbbUCVe6q5OemZgfI9woYh8o7ZnRhR9U9kZcMY8Nsh443KR2DCNlwZq1UCP-olQ0NgtQf_qb-fLgK_KVJ2hsUBFDANxwd0/s450/shinkansen_e6_superkomachi.png',450,137,11,11,441,130],
+        ['AVvXsEgQ7KaysxTUeNwshBH_ri2Peg1HdGvzbM0Db30u7UO3GYXzOlf2MSpb9J31x-C8Xipr1Po8KTPSFEbOeS5dJVO581hpt88LYEYuO-XV99EucZDwoKskv8EyasHcmprcC1oKuOr8E5mJ9qWp/s450/shinkansen_e6_superkomachi_chukan.png',450,163,12,13,437,154]],
+    e7:[['AVvXsEjY8NH9meSkt-xZ2hTgdKc2Y2SbRYcUXtmXMl7BhJBo6VXmHZVY1X0-le9djGmCl0OIoQJuj7BvXX1Y14di3S89eVvJi8Ffv2WFTkkO18xANbNwxtQUzuBg0SZZY-peMSfJzlnNDLw9THE/s540/shinkansen_e7_w7.png',540,141,14,10,529,133],
+        ['AVvXsEhWEDewhO0wNnmS3kKcvH6ufdWWTN9vQ6DpD1XosjnD7x0Pn5fiXfBTSCT51PgWfPqswXbrJOZNs7sSI3bDBkPuO3sqhQd2cGhAXmP-y-v1eIzz_SmTxldVv6qRUqo6HsScxi4G5GRO5w8/s400/shinkansen_e7_w7_chukan.png',400,141,6,10,393,133]],
+    n700:[['AVvXsEjNGHo47yZjj4OisYmE-1jD9mEp9lr995OF3k2GfOtm3ZBJYFkp9JxVjM52rAcV1RVBCVk4jEsGvwmFJydq9gZkY7_g75mOXiUvXkZzg_JOF28N1HxVCpoRGQ7pQH-u0VCekTFjGjuFByEp/s600/700kei.png',600,229,18,48,573,195],
+        ['AVvXsEic78Kve7OOlVTxP6s69-fx8UYOvJlLvYSyCL9l4r_0HpjBl7ayHuEmWJZF24wChJFSYfd34rxS5B36Ydmi70UAgcrn8WYOGHnc3Xpk7kAwzBCHHycBvxFlnl4N4Ay6Y38neuQd9BqifV4/s600/700kei.png',600,234,46,32,559,206]],
+    dy:[['AVvXsEg23w_yBxI4BtWvX0EsrR4z4dAxYs1za7YT1Ih2WhFIU2Clek6Mpx-QpJgIrSJtwGPlU8cDu_GCc00DTcQmQ0_f9iAgyGVcDSB67tFpHQ71GY-FaRU5xE2_DzpEukH4Vf4j6-DEpWvdGdOK/s600/doctoryellow.png',600,229,23,40,577,185],
+        ['AVvXsEhrIJboU_fgm4QEBA3uc92Z0OJXItLpXFCfNrYzxvymQcA-A7NCEQ8P0PyuaddFk9Q_4-U8Q5qC2Fd9ujRGd90XyEg-fviolCnkGI5auqh8eS_cxCaE5xNuyI6eEV-ugWXU9ERnsOMZs8A/s600/doctoryellow.png',600,234,44,34,554,206]],
+    zero:[['AVvXsEhxY6wVC9fT03f7J65A6_pl7djhP84ZdtqmwVfQUTgPKyWNI2NAslBzoH2KV1zP4QlvDbZoRLM-I9qaoD-BC2GnDtPl8RuqOVGP8OwVXmI6ZGuxC1bLTR7z3-VMURb-Bevt26355wXSI8IH/s600/0kei.png',600,229,50,27,556,199],
+        ['AVvXsEjZSAlP8k94kX7HRbkD1ff29Auq06dRgObDb08COSi4mRp7Kme-Av7nYh2yWtTw4w4VnjcEvZJUjwj0EnHhjxJZJbr8fkS9AD8SBTSKxAG2Sq-t8WTWdBCNogorH8p_m5Y7y8jZilcZQ18/s600/0kei.png',600,259,45,39,558,237]],
+    noche:[['AVvXsEhX8kazkB_bf1vMqRjnZlZvfmP3yPzi3Vqa9n1_QEvcv5tr62Pkk2vKYOz6oD7HNWUcgNDIsgVrxJHNAqNf_29enMjgBxZny3pUMmeh_-qxDv2tFulJqpxkyp7lvpk08t0Bt4qwJMgeXI_C/s600/500kei.png',600,229,0,45,599,179],
+        ['AVvXsEgnFoSEkQ1IJ7a-6t4MaDneNymR_74JBbiFDYUvdDq4FA-AbWX3sHrq_-PFn3ayV_Ccy6SRgjVdi14MN1qLbzb5p6FaJPB-ZeNdYrlJ6NBRe0ODnVwMQkYkdLex3UvX4y0MIdu43ebjAes/s600/500kei.png',600,234,48,46,557,205]]
+  };
+  var TRAIN_H=32;
+  function carHTML(c,s,cls){
+    var bw=(c[5]-c[3]+1)*s, bh=(c[6]-c[4]+1)*s;
+    return '<div class="car '+cls+'" style="width:'+bw.toFixed(1)+'px;height:'+bh.toFixed(1)+'px">'+
+      '<img alt="" src="'+IRA+c[0]+'" style="width:'+(c[1]*s).toFixed(1)+'px;left:'+(-c[3]*s).toFixed(1)+'px;top:'+(-c[4]*s).toFixed(1)+'px"></div>';
+  }
+  function renderTrain(id){
+    var cars=CARS[id];
+    if(!cars){trainEl.innerHTML=trainSVG(NOSE[id]||'aero');trainEl.style.setProperty('--tw','330px');return}
+    var front=cars[0], mid=cars[1], sf=TRAIN_H/(front[6]-front[4]+1), sm=TRAIN_H/(mid[6]-mid[4]+1);
+    trainEl.innerHTML=carHTML(front,sf,'front')+carHTML(mid,sm,'mid')+carHTML(mid,sm,'mid')+carHTML(front,sf,'tail');
+    var w=0; trainEl.querySelectorAll('.car').forEach(function(c){w+=parseFloat(c.style.width)});
+    trainEl.style.setProperty('--tw',Math.round(w)+'px');
+    var failed=false;
+    trainEl.querySelectorAll('img').forEach(function(im){im.addEventListener('error',function(){
+      if(failed) return; failed=true; trainEl.innerHTML=trainSVG(NOSE[id]||'aero'); trainEl.style.setProperty('--tw','330px');
+    })});
+  }
+  var trainEl=document.getElementById('train');
   function setTheme(id){
+    renderTrain(id);
+    trainEl.classList.remove('go'); void trainEl.offsetWidth; trainEl.classList.add('go');
     curTheme=id; document.documentElement.dataset.theme=id;
     try{localStorage.setItem('theme',id)}catch(e){}
     themeName.textContent=nameOf(id);
@@ -261,6 +382,7 @@
     return leafletReady;
   }
   function mapView(){
+    clearInterval(heroTimer);
     document.title='Mapa — Fotos en 日本';
     setNav('map');
     var groups={}, n=0;

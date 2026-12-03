@@ -5,6 +5,7 @@ Build the gallery from your original photos.
   originals/<album-folder>/*.jpg   <- put your full-size photos here (not uploaded)
   originals/<album-folder>/album.txt   (optional) title / place / date / cover / note
   originals/<album-folder>/captions.txt (optional) "IMG_0012.jpg: caption text"
+  originals/<album-folder>/favorites.txt (optional) one file name per line -> homepage slideshow
   originals/<album-folder>/locations.txt (optional) "DSC04386.JPG: Fujikawa, Shizuoka" (place name or "lat, lon")
   originals/<album-folder>/videos.txt   (optional) "C0005.MP4: https://vimeo.com/123456789"
                                         (Vimeo or YouTube links; captions.txt works for videos too)
@@ -262,6 +263,13 @@ def main():
         info = read_kv(folder / "album.txt")
         caps = read_captions(folder / "captions.txt")
         places = read_captions(folder / "locations.txt")  # same "file: text" format
+        favs = set()
+        fav_file = folder / "favorites.txt"
+        if fav_file.exists():
+            for line in fav_file.read_text(encoding="utf-8").splitlines():
+                line = line.split("#", 1)[0].strip()
+                if line:
+                    favs.add(Path(line).stem.lower())
         album_place = info.get("location", "")
         album_ll = geocode(album_place, geo_cache)
         slug = slugify(folder.name)
@@ -294,6 +302,8 @@ def main():
             for k in ("camera", "lens", "settings", "date"):
                 if m.get(k):
                     item[k] = m[k]
+            if f.stem.lower() in favs:
+                item["fav"] = True
             own = places.get(f.stem.lower(), "")
             ll = geocode(own, geo_cache) if own else (m.get("gps") or album_ll)
             if ll:

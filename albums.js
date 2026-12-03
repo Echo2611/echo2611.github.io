@@ -57,6 +57,18 @@ window.ALBUMS = [
         "caption": ""
       },
       {
+        "src": "photos/shizuoka-fujikawa/IMG_0414.jpg",
+        "caption": ""
+      },
+      {
+        "src": "photos/shizuoka-fujikawa/IMG_0437.jpg",
+        "caption": ""
+      },
+      {
+        "src": "photos/shizuoka-fujikawa/IMG_0524.jpg",
+        "caption": ""
+      },
+      {
         "src": "photos/shizuoka-fujikawa/P1183513.jpg",
         "caption": ""
       },
@@ -192,6 +204,10 @@ window.ALBUMS = [
       },
       {
         "src": "photos/tokyo/DSC04363.jpg",
+        "caption": ""
+      },
+      {
+        "src": "photos/tokyo/IMG_2687.jpg",
         "caption": ""
       },
       {

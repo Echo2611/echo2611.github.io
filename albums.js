@@ -9,6 +9,22 @@ window.ALBUMS = [
     "cover": "photos/shizuoka-fujikawa/DSC04386.jpg",
     "photos": [
       {
+        "video": "https://player.vimeo.com/video/1252379234?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=cc12c252c2",
+        "provider": "vimeo",
+        "url": "https://vimeo.com/1252379234/cc12c252c2",
+        "thumb": "https://i.vimeocdn.com/video/2233507836-9a6849941766dcc98d4b1ad98045e08ea91bc1c35e0d7572f18aa951ac78180a-d_1280?region=us",
+        "ratio": 1.7778,
+        "caption": ""
+      },
+      {
+        "video": "https://player.vimeo.com/video/1252380283?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=91aa48f3cb",
+        "provider": "vimeo",
+        "url": "https://vimeo.com/1252380283/91aa48f3cb",
+        "thumb": "https://i.vimeocdn.com/video/2233509263-9107a2ce30ffa9d8df669a6ed17a62187479df16e7c33b42ef0a00416c0f16aa-d_1280?region=us",
+        "ratio": 1.7778,
+        "caption": ""
+      },
+      {
         "src": "photos/shizuoka-fujikawa/DSC04386.jpg",
         "caption": ""
       },
@@ -66,6 +82,14 @@ window.ALBUMS = [
       },
       {
         "src": "photos/shizuoka-fujikawa/IMG_0524.jpg",
+        "caption": ""
+      },
+      {
+        "video": "https://player.vimeo.com/video/1252380911?autoplay=1&dnt=1&title=0&byline=0&portrait=0&h=32d1e56a49",
+        "provider": "vimeo",
+        "url": "https://vimeo.com/1252380911/32d1e56a49",
+        "thumb": "https://i.vimeocdn.com/video/2233509455-fe55b98350dc82dc864702cfce0a780f834d7ac159fd7bf2767758b193274b37-d_1280?region=us",
+        "ratio": 0.5624,
         "caption": ""
       },
       {

@@ -701,6 +701,202 @@ window.ALBUMS = [
         "place": "Takanawa Gateway Station"
       },
       {
+        "src": "photos/tokyo/DSC04748.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04748.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "34mm · f/5 · 1/800s · ISO 100",
+        "date": "2026-12-08T09:56",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04749.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04749.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/4.5 · 1/800s · ISO 100",
+        "date": "2026-12-08T09:56",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04752.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04752.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/6.3 · 1/800s · ISO 100",
+        "date": "2026-12-08T09:56",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04753.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04753.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "49mm · f/5 · 1/800s · ISO 100",
+        "date": "2026-12-08T09:57",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04754.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04754.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "49mm · f/5.6 · 1/800s · ISO 100",
+        "date": "2026-12-08T09:57",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04755.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04755.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "29mm · f/5 · 1/800s · ISO 100",
+        "date": "2026-12-08T09:57",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04758.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04758.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "28mm · f/4.5 · 1/800s · ISO 100",
+        "date": "2026-12-08T09:58",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04759.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04759.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "28mm · f/7.1 · 1/800s · ISO 100",
+        "date": "2026-12-08T09:59",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04764.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04764.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/4.5 · 1/1000s · ISO 100",
+        "date": "2026-12-08T10:01",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04766.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04766.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "51mm · f/4 · 1/1000s · ISO 100",
+        "date": "2026-12-08T10:02",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04767.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04767.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/6.3 · 1/1000s · ISO 100",
+        "date": "2026-12-08T10:02",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04772.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04772.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "26mm · f/4 · 1/1000s · ISO 160",
+        "date": "2026-12-08T10:06",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04773.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04773.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "88mm · f/5 · 1/1000s · ISO 100",
+        "date": "2026-12-08T10:07",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
+        "src": "photos/tokyo/DSC04776.jpg",
+        "thumb": "photos/tokyo/thumbs/DSC04776.jpg",
+        "caption": "",
+        "camera": "Sony α6400",
+        "lens": "E PZ 18-105mm F4 G OSS",
+        "settings": "105mm · f/4 · 1/1000s · ISO 100",
+        "date": "2026-12-08T10:07",
+        "ll": [
+          35.549,
+          139.78
+        ],
+        "place": "Haneda Airport"
+      },
+      {
         "src": "photos/tokyo/IMG_2687.jpg",
         "thumb": "photos/tokyo/thumbs/IMG_2687.jpg",
         "caption": "",
